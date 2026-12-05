@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "therapist-preference-booking",
+      "date": "2026-12-12",
+      "text": {
+        "zh-Hant": {
+          "q": "線上預約按摩時，可以指定女老師嗎？",
+          "a": "可以。在預約表的「老師選擇」勾選「指定女老師」。若希望由櫃檯安排，就選「無指定」。送出後，櫃檯會依您選的時段確認老師安排。"
+        },
+        "en": {
+          "q": "Can I request a female massage therapist when I book online?",
+          "a": "Yes. Under “Therapist preference”, choose “Female therapist”. Choose “No preference” if you would like reception to assign a therapist. Reception will confirm who is available for your requested time."
+        },
+        "zh-Hans": {
+          "q": "在线预约按摩时，可以指定女老师吗？",
+          "a": "可以。在预约表的“老师选择”中勾选“指定女老师”。如果希望由前台安排，就选“无指定”。提交后，前台会根据您选的时段确认老师安排。"
+        },
+        "ja": {
+          "q": "オンライン予約で女性セラピストを希望できますか？",
+          "a": "はい。予約フォームで「女性セラピスト」をお選びください。受付にお任せの場合は「指定なし」を選択してください。送信後、受付がご希望の時間帯に対応できるセラピストを確認し、ご案内します。"
+        },
+        "ko": {
+          "q": "온라인 예약 시 여성 테라피스트를 요청할 수 있나요?",
+          "a": "네. 예약 양식의 ‘테라피스트 선택’에서 ‘여성 테라피스트’를 선택해 주세요. 배정을 맡기고 싶다면 ‘지정 없음’을 선택하세요. 접수 후 프런트에서 요청하신 시간에 배정 가능한 테라피스트를 확인해 드립니다."
+        }
+      }
+    },
+    {
+      "id": "oil-massage-fragrance-request",
+      "date": "2026-12-13",
+      "text": {
+        "zh-Hant": {
+          "q": "有想避開的香氣，預約精油按摩時要怎麼說？",
+          "a": "預約時請告訴櫃檯，您想避開哪一種香氣或油品。服務前可再和老師核對當次使用的產品，再決定是否適合這次按摩。"
+        },
+        "en": {
+          "q": "How do I ask about a scent or oil I want to avoid?",
+          "a": "When booking an oil massage, tell reception which scent or oil you want to avoid. Before the session starts, you can check the products with your therapist and decide whether to go ahead."
+        },
+        "zh-Hans": {
+          "q": "有想避开的香气，预约精油按摩时要怎么说？",
+          "a": "预约时请告诉前台，您想避开哪一种香气或油品。服务前可以再和老师核对这次使用的产品，再决定是否适合这次按摩。"
+        },
+        "ja": {
+          "q": "オイルマッサージで避けたい香りがあるときは、どう伝えればよいですか？",
+          "a": "ご予約時に、避けたい香りやオイルの種類を受付にお伝えください。当日は始める前に、使用する製品を担当のセラピストと確認してから、施術を受けるかお決めいただけます。"
+        },
+        "ko": {
+          "q": "오일 마사지에 피하고 싶은 향이 있으면 어떻게 알려야 하나요?",
+          "a": "예약할 때 피하고 싶은 향이나 오일을 프런트에 알려 주세요. 마사지가 시작되기 전에 담당 테라피스트와 사용할 제품을 확인한 뒤 마사지를 받을지 결정하실 수 있습니다."
+        }
+      }
+    }
+  ]
+}
