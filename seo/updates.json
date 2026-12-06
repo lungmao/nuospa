@@ -209,6 +209,58 @@
           "a": "90분 임산부 릴랙스 마사지는 3,000대만달러, 동행의 90분 오일 마사지는 2,700대만달러로 두 분 합계 5,700대만달러입니다. 원하는 날짜와 시작 시각, 각자 받을 코스와 임산부 마사지에서 원하는 점을 알려 주세요. 같은 방을 원하시면 함께 말씀해 주세요. 직원이 테라피스트 두 명과 방의 예약 가능 여부를 확인해 답변드립니다."
         }
       }
+    },
+    {
+      "date": "2026-12-20",
+      "id": "heel-callus-care-scope-and-price",
+      "text": {
+        "zh-Hant": {
+          "q": "想保養腳跟角質，預約哪一項、費用多少？",
+          "a": "官網的「足部深層保養」為 60 分鐘、NT$3,000，包含足部角質保養。若特別在意腳跟，預約時可先向櫃檯說明，開始前再和服務人員一起看當天的足部狀況，確認可以照顧的範圍。"
+        },
+        "zh-Hans": {
+          "q": "脚跟想做角质护理，该约哪个项目，多少钱？",
+          "a": "足部护理为 60 分钟，新台币 3,000 元，包含足部角质护理。如果特别在意脚跟，请在预约时告诉前台，到店后再由服务人员根据当天的足部状况与您确认护理范围。"
+        },
+        "en": {
+          "q": "Which service should I book for rough heels, and what does it cost?",
+          "a": "Foot care is NT$3,000 for 60 minutes and includes callus care. If your heels are your main concern, mention them when you book. Before starting, your therapist will discuss the condition of your feet and confirm which areas they can work on that day."
+        },
+        "ja": {
+          "q": "かかとの角質が気になる場合、どのメニューで料金はいくらですか？",
+          "a": "足の角質ケアを含むフットケアは60分で3,000台湾ドルです。とくにかかとが気になる方は、ご予約の際に受付にお伝えください。当日は始める前に足の状態を確認し、どの範囲をケアできるかを担当者と相談します。"
+        },
+        "ko": {
+          "q": "발뒤꿈치 각질이 신경 쓰여요. 어떤 코스를 예약하고 요금은 얼마인가요?",
+          "a": "발 각질 관리가 포함된 발 집중 케어는 60분에 NT$3,000입니다. 발뒤꿈치를 집중적으로 보고 싶다면 예약할 때 프런트에 말씀해 주세요. 당일에는 시작 전에 발 상태를 함께 확인하고 담당자와 관리할 범위를 정합니다."
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "id": "last-day-massage-departure-buffer",
+      "text": {
+        "zh-Hant": {
+          "q": "台北旅行最後一天想按摩，趕下一段行程怎麼抓時間？",
+          "a": "先決定最晚幾點必須離店，再倒推課程。以希望 16:00 離店為例，14:00 開始的 90 分鐘精油按摩預計 15:30 結束，還有 30 分鐘可更衣、整理隨身物品。前往下一站的交通時間要另外預留；預約時可把最晚離店時間告訴櫃檯，一起確認安排。"
+        },
+        "zh-Hans": {
+          "q": "台北旅行最后一天想做按摩，怎么给后面的行程留时间？",
+          "a": "先确定最晚几点要离店，再倒推时间。例如要在 16:00 离开，14:00 开始的 90 分钟精油按摩预计 15:30 结束，还有半小时更衣和收拾随身物品。到下一站的交通时间要另外算；预约时可以告诉前台您最晚几点要走，以便确认安排。"
+        },
+        "en": {
+          "q": "Can I fit a massage into my last day in Taipei?",
+          "a": "Work back from the time you need to leave the spa. If you need to head out at 4 pm, a 90-minute oil massage starting at 2 pm would finish around 3:30 pm. That leaves half an hour to change and gather your things. Allow extra time for onward travel and tell reception your departure deadline when you request a slot."
+        },
+        "ja": {
+          "q": "台北旅行の最終日にマッサージを受けたいのですが、時間はどう決めますか？",
+          "a": "お店を出たい時刻から逆算してみてください。たとえば16時には出発したい場合、14時から90分のオイルマッサージなら終了の目安は15時30分で、着替えや身支度に30分残ります。次の目的地までの移動時間は別に見積もり、予約時に出発したい時刻を受付にお伝えください。"
+        },
+        "ko": {
+          "q": "타이베이 여행 마지막 날, 다음 일정 전에 마사지를 받을 수 있을까요?",
+          "a": "매장을 나가야 하는 시각부터 거꾸로 계산해 보세요. 오후 4시에 출발해야 한다면 오후 2시에 시작하는 90분 오일 마사지는 오후 3시 30분쯤 끝나므로 옷을 갈아입고 소지품을 챙길 시간이 30분 남습니다. 다음 장소로 이동하는 시간은 따로 잡고, 예약 시 프런트에 매장을 떠나야 하는 시간을 알려 주세요."
+        }
+      }
     }
   ]
 }
