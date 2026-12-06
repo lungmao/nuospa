@@ -52,6 +52,32 @@
           "a": "예약할 때 피하고 싶은 향이나 오일을 프런트에 알려 주세요. 마사지가 시작되기 전에 담당 테라피스트와 사용할 제품을 확인한 뒤 마사지를 받을지 결정하실 수 있습니다."
         }
       }
+    },
+    {
+      "id": "overseas-phone-code-booking",
+      "date": "2026-12-14",
+      "text": {
+        "zh-Hant": {
+          "q": "來台北旅遊，可以用海外手機號碼預約按摩嗎？",
+          "a": "可以。在諾 SPA 官網預約表選擇電話的國家／地區代碼，再填入手機號碼，也可以直接填寫以「+」開頭的完整國際電話號碼。切換網站語言不會自動更換國碼，送出前請核對號碼，方便櫃檯聯繫確認預約。"
+        },
+        "zh-Hans": {
+          "q": "来台北旅游，可以用海外手机号码预约按摩吗？",
+          "a": "可以。在诺 SPA 官网预约表中选择电话的国家或地区代码，再填写手机号码，也可以直接填写以“+”开头的完整国际电话号码。切换网站语言不会自动更换区号，提交前请核对号码，方便前台联系确认预约。"
+        },
+        "en": {
+          "q": "Can I book a massage in Taipei using an overseas mobile number?",
+          "a": "Yes. On the NUO SPA booking form, select your country or region calling code and enter your mobile number, or enter the full international number beginning with +. Changing the website language does not change the calling code. Please check your number before submitting so reception can contact you to confirm your booking."
+        },
+        "ja": {
+          "q": "台北旅行中、海外の携帯電話番号でマッサージを予約できますか？",
+          "a": "はい。NUO SPAの予約フォームで国・地域の国際電話番号を選択して携帯電話番号を入力するか、＋から始まる国際形式の電話番号を入力してください。サイトの表示言語を変更しても国番号は自動で変わりません。受付から予約確認の連絡ができるよう、送信前に番号をご確認ください。"
+        },
+        "ko": {
+          "q": "타이베이 여행 중 해외 휴대전화 번호로 마사지를 예약할 수 있나요?",
+          "a": "네. NUO SPA 공식 홈페이지 예약 양식에서 국가·지역 전화 코드를 선택한 후 휴대전화 번호를 입력하거나, +로 시작하는 전체 국제 전화번호를 입력해 주세요. 홈페이지 언어를 변경해도 국가 코드는 자동으로 바뀌지 않습니다. 프런트에서 예약 확인 연락을 드릴 수 있도록 제출 전에 번호를 확인해 주세요."
+        }
+      }
     }
   ]
 }
