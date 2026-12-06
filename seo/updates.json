@@ -78,6 +78,137 @@
           "a": "네. NUO SPA 공식 홈페이지 예약 양식에서 국가·지역 전화 코드를 선택한 후 휴대전화 번호를 입력하거나, +로 시작하는 전체 국제 전화번호를 입력해 주세요. 홈페이지 언어를 변경해도 국가 코드는 자동으로 바뀌지 않습니다. 프런트에서 예약 확인 연락을 드릴 수 있도록 제출 전에 번호를 확인해 주세요."
         }
       }
+    },
+    {
+      "id": "late-evening-oil-massage-taipei",
+      "date": "2026-12-15",
+      "text": {
+        "zh-Hant": {
+          "q": "晚上 10 點想在忠孝敦化做精油按摩，90 分鐘和 120 分鐘各幾點結束？",
+          "a": "諾 SPA 營業到午夜。若櫃檯確認可於台北時間 22:00 開始精油按摩，90 分鐘方案為 NT$2,700，預計 23:30 結束。120 分鐘為 NT$3,500，預計午夜結束。請在預約表選擇日期、精油按摩和希望的時長，等櫃檯回覆確認。"
+        },
+        "zh-Hans": {
+          "q": "想在忠孝敦化约晚上 10 点的精油按摩，90 分钟和 120 分钟分别几点结束？",
+          "a": "诺 SPA 营业至午夜。如果前台确认能在台北时间 22:00 开始，90 分钟精油按摩为新台币 2,700 元，预计 23:30 结束。120 分钟为新台币 3,500 元，预计午夜结束。请在预约表中选择日期、精油按摩和希望的时长，等前台回复确认。"
+        },
+        "en": {
+          "q": "If I book an oil massage near Zhongxiao Dunhua at 10 pm, when would I finish?",
+          "a": "NUO SPA is open until midnight. If reception confirms a 10 pm start in Taipei, a 90-minute oil massage costs NT$2,700 and would finish at 11:30 pm. A 120-minute session costs NT$3,500 and would finish at midnight. Select your date, oil massage and preferred duration on the booking form. Reception will confirm availability."
+        },
+        "ja": {
+          "q": "忠孝敦化で夜10時からオイルマッサージを受けると、何時に終わりますか？",
+          "a": "諾 SPAは深夜0時まで営業しています。台北時間の22時開始で予約が確定した場合、90分コースは2,700台湾ドルで終了予定は23時30分、120分コースは3,500台湾ドルで終了予定は深夜0時です。予約フォームで日付、オイルマッサージ、ご希望のコース時間をお選びください。受付が空き状況を確認してご連絡します。"
+        },
+        "ko": {
+          "q": "중샤오둔화에서 밤 10시에 오일 마사지를 시작하면 몇 시에 끝나나요?",
+          "a": "누오 스파는 자정까지 운영합니다. 프런트에서 타이베이 현지 시각 밤 10시 예약을 확정하면 90분 코스는 NT$2,700으로 밤 11시 30분에, 120분 코스는 NT$3,500으로 자정에 끝날 예정입니다. 예약 양식에서 날짜와 오일 마사지, 원하는 시간을 선택해 주세요. 프런트에서 예약 가능 여부를 확인해 드립니다."
+        }
+      }
+    },
+    {
+      "id": "one-hour-foot-care-or-dry-head-spa",
+      "date": "2026-12-16",
+      "text": {
+        "zh-Hant": {
+          "q": "只有一小時、預算 NT$3,000，足部保養和乾式頭部 SPA 可以怎麼選？",
+          "a": "兩項的 60 分鐘方案都是 NT$3,000。若想處理腳底厚皮，可選「足部深層保養」，開始前和老師確認想修整的部位。若想讓頭皮和肩頸放鬆，可選「睡眠 SPA」，全程採乾式手技，不用油，也不用洗頭。"
+        },
+        "zh-Hans": {
+          "q": "有一小时、预算 3,000 新台币，足部护理和干式头部 SPA 怎么选？",
+          "a": "两项的 60 分钟方案都是 3,000 新台币。想修整脚底厚皮，可选「足部深层保养」，开始前告诉护理人员想重点照顾哪里。想放松头皮和肩颈，可选「睡眠 SPA」，全程采用干式手法，不用精油，也不用洗头。"
+        },
+        "en": {
+          "q": "I have an hour in Taipei and NT$3,000. Should I book foot care or a dry head spa?",
+          "a": "Both 60-minute options cost NT$3,000. Choose foot care if you want help with rough skin on your soles. You and the practitioner can agree which areas to work on before starting. Choose Sleep SPA if you’d prefer a dry scalp, neck and shoulder massage, with no oil or hair washing."
+        },
+        "ja": {
+          "q": "台北で1時間、予算は3,000台湾ドル。フットケアとドライヘッドスパはどう選べばいいですか？",
+          "a": "どちらも60分で3,000台湾ドルです。足裏の硬くなった角質が気になる方は「足の集中ケア」をお選びください。始める前に、お手入れしたい箇所を担当者と確認します。頭皮や首・肩をほぐしたい方には「スリープSPA」があります。オイルや水を使わず、洗髪もありません。"
+        },
+        "ko": {
+          "q": "한 시간에 예산은 3,000대만달러예요. 발 관리와 드라이 헤드 스파 중 무엇을 고르면 좋을까요?",
+          "a": "두 코스 모두 60분에 3,000대만달러입니다. 발바닥의 굳은 각질을 다듬고 싶다면 ‘발 집중 케어’를 고르고 시작 전에 관리받고 싶은 부위를 알려 주세요. 두피와 목, 어깨를 풀고 싶다면 ‘슬립 SPA’가 어울립니다. 오일이나 물을 쓰지 않고 머리를 감는 과정도 없습니다."
+        }
+      }
+    },
+    {
+      "id": "tuina-or-aromatherapy-shoulders-budget",
+      "date": "2026-12-17",
+      "text": {
+        "zh-Hant": {
+          "q": "想多放鬆肩背，整復推拿和 90 分鐘精油按摩的手法、價格有什麼差別？",
+          "a": "偏好徒手揉按和適度伸展，可選「整復推拿及整脊」，每次 NT$3,000。喜歡用精油連續推撫，可選 90 分鐘 SPA 精油按摩，NT$2,700。兩者相差 NT$300。預約時寫下希望加強肩背，到店後再和老師確認力道。"
+        },
+        "zh-Hans": {
+          "q": "想重点放松肩背，整复推拿和 90 分钟精油按摩的手法、价格有什么区别？",
+          "a": "喜欢徒手揉按和轻柔伸展，可以选「整复推拿及整脊」，每次 3,000 新台币。喜欢用精油做连贯的推抚，可以选 90 分钟 SPA 精油按摩，2,700 新台币。两项相差 300 新台币。预约时写明想重点放松肩背，到店后再和按摩师确认力度。"
+        },
+        "en": {
+          "q": "For a shoulder and back focus, how does tuina compare with a 90-minute oil massage?",
+          "a": "Tuina costs NT$3,000 per session and uses hands-on kneading and gentle stretches. If you prefer long, gliding strokes with aromatherapy oil, the 90-minute oil massage is NT$2,700, a difference of NT$300. Mention your shoulders and back in your booking request and discuss pressure with your practitioner when you arrive."
+        },
+        "ja": {
+          "q": "肩や背中を中心にほぐしたいとき、推拿と90分のオイルマッサージはどう違いますか？",
+          "a": "「推拿・カイロプラクティック」は手でもみほぐし、穏やかなストレッチを取り入れるコースで、1回3,000台湾ドルです。アロマオイルを使ってゆっくり滑らせる手技がお好みなら、90分のオイルマッサージは2,700台湾ドル。料金の差は300台湾ドルです。予約時に肩や背中を中心にと伝え、当日、力加減を担当者とご相談ください。"
+        },
+        "ko": {
+          "q": "어깨와 등을 집중적으로 받고 싶어요. 추나와 90분 오일 마사지는 어떻게 다른가요?",
+          "a": "‘추나·카이로프랙틱’은 손으로 주무르는 동작과 부드러운 스트레칭을 활용하며 1회 3,000대만달러입니다. 아로마 오일로 길게 쓸어 주는 동작을 좋아한다면 90분 오일 마사지는 2,700대만달러로, 두 코스의 차이는 300대만달러입니다. 예약할 때 어깨와 등을 원한다고 적고 당일 담당자와 압을 맞춰 보세요."
+        }
+      }
+    },
+    {
+      "id": "basic-or-aha-facial-price-difference",
+      "date": "2026-12-18",
+      "text": {
+        "zh-Hant": {
+          "q": "預約臉部保養，想做清潔和臉部按摩要選哪一項？果酸保養要多多少預算？",
+          "a": "基礎臉部保養為 NT$3,500，內容包括清潔、臉部按摩與安瓶導入，粉刺清潔會依當次膚況安排。果酸臉部保養是另一項可單獨預約的服務，NT$4,500，兩項價差 NT$1,000。若考慮果酸，可先告訴美容師平常使用的保養品，一起確認當天的產品與步驟。"
+        },
+        "zh-Hans": {
+          "q": "想做清洁和面部按摩，该选哪项护理？果酸护理的预算要多多少？",
+          "a": "基础面部护理是 3,500 新台币，包括清洁、面部按摩和安瓶护理，粉刺清洁按当日肤况安排。果酸面部护理可单独预约，价格是 4,500 新台币，两项相差 1,000 新台币。考虑果酸护理时，可以先告诉美容师平时用的护肤品，再一起确认当天的产品和步骤。"
+        },
+        "en": {
+          "q": "Which facial includes cleansing and a face massage, and how much more is an AHA facial?",
+          "a": "The NT$3,500 basic facial includes cleansing, a face massage and an ampoule application. The practitioner will discuss blackhead care with you based on your skin that day. The AHA facial is a separate NT$4,500 service, a difference of NT$1,000. If you’re considering it, share your usual skincare products so you can discuss the products and steps before you begin."
+        },
+        "ja": {
+          "q": "クレンジングと顔のマッサージを受けたい場合はどのコース？ AHAフェイシャルとの料金差は？",
+          "a": "ベーシックフェイシャルは3,500台湾ドルで、クレンジング、顔のマッサージ、アンプル美容液でのケアを含みます。毛穴のケアは当日の肌の状態を見て相談します。AHAフェイシャルは単独で予約できる4,500台湾ドルのコースで、差額は1,000台湾ドルです。AHAをご検討の方は、普段お使いの化粧品を伝え、当日の製品と手順をご確認ください。"
+        },
+        "ko": {
+          "q": "클렌징과 얼굴 마사지를 받고 싶다면 어떤 코스를 고르면 되나요? AHA 관리와 가격 차이도 궁금해요.",
+          "a": "베이직 페이셜 케어는 3,500대만달러로 클렌징, 얼굴 마사지, 앰플 관리를 포함합니다. 피지·면포 관리는 당일 피부 상태를 보고 담당자와 상의합니다. AHA 페이셜 케어는 따로 예약하는 4,500대만달러 코스로 가격 차이는 1,000대만달러입니다. AHA 관리를 고려한다면 평소 쓰는 제품을 알려 주고 당일 사용할 제품과 순서를 확인해 보세요."
+        }
+      }
+    },
+    {
+      "id": "prenatal-and-companion-oil-same-start",
+      "date": "2026-12-19",
+      "guide": "massage-for-two",
+      "text": {
+        "zh-Hant": {
+          "q": "我想做孕媽咪舒緩按摩，同行者選精油按摩，兩人都做 90 分鐘怎麼預約？",
+          "a": "孕媽咪舒緩按摩為 NT$3,000，同行者的 90 分鐘精油按摩為 NT$2,700，兩人合計 NT$5,700。詢問時註明兩項服務、日期和想一起開始的時間，並告訴櫃檯您的孕期按摩偏好。若想同房也請寫下，等候櫃檯確認兩位老師與房間安排。"
+        },
+        "zh-Hans": {
+          "q": "我想做孕期舒缓按摩，同行的人选精油按摩，两人都做 90 分钟怎么预约？",
+          "a": "孕期舒缓按摩是 3,000 新台币，同行者的 90 分钟精油按摩是 2,700 新台币，两人共 5,700 新台币。咨询时写明两项服务、日期和希望一起开始的时间，告诉前台您的按摩偏好。如果想在同一间包房也请注明，等前台确认两位按摩师和房间安排。"
+        },
+        "en": {
+          "q": "Can I request a prenatal massage while my companion has a 90-minute oil massage?",
+          "a": "The 90-minute prenatal massage costs NT$3,000 and your companion’s 90-minute oil massage costs NT$2,700, for a total of NT$5,700. Tell reception which two services you’d like, your preferred date and start time, and any preferences for your prenatal session. If you’d like to share a room, mention that too. Reception will check both therapists and the room before confirming."
+        },
+        "ja": {
+          "q": "私はマタニティマッサージ、同行者はオイルマッサージ。2人とも90分で同じ時間に予約できますか？",
+          "a": "マタニティマッサージは3,000台湾ドル、同行者の90分オイルマッサージは2,700台湾ドルで、合計5,700台湾ドルです。2人それぞれのコース、希望日、同時に始めたい時刻をお知らせください。マタニティマッサージでのご希望や、同室を希望される場合はその旨もお伝えください。受付が担当者2人とお部屋の空きを確認してお返事します。"
+        },
+        "ko": {
+          "q": "저는 임산부 마사지, 동행은 오일 마사지를 받고 싶어요. 두 사람 모두 90분으로 같은 시각에 예약할 수 있나요?",
+          "a": "90분 임산부 릴랙스 마사지는 3,000대만달러, 동행의 90분 오일 마사지는 2,700대만달러로 두 분 합계 5,700대만달러입니다. 원하는 날짜와 시작 시각, 각자 받을 코스와 임산부 마사지에서 원하는 점을 알려 주세요. 같은 방을 원하시면 함께 말씀해 주세요. 직원이 테라피스트 두 명과 방의 예약 가능 여부를 확인해 답변드립니다."
+        }
+      }
     }
   ]
 }
