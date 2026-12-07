@@ -28,6 +28,32 @@
       }
     },
     {
+      "id": "oil-or-dry-head",
+      "date": "2026-12-07",
+      "text": {
+        "zh-Hant": {
+          "q": "忠孝敦化站附近做 90 分鐘按摩，精油按摩和睡眠 SPA 怎麼選？各多少錢？",
+          "a": "想用精油放鬆全身，選「SPA 精油按摩」，90 分鐘每人 NT$2,700。想把時間留給頭皮和肩頸，選「睡眠 SPA」，全程無水無油，90 分鐘每人 NT$4,500。預約時，點首頁對應服務下方的 90 分鐘按鈕，填寫希望的日期與時間，等櫃檯確認後再到店。"
+        },
+        "zh-Hans": {
+          "q": "忠孝敦化站附近做 90 分钟按摩，精油按摩和睡眠 SPA 怎么选？各多少钱？",
+          "a": "想用精油放松全身，选「SPA 精油按摩」，90 分钟每人 NT$2,700。想重点放松头皮和肩颈，选「睡眠 SPA」，全程不用水和油，90 分钟每人 NT$4,500。预约时，点击首页对应项目下方的 90 分钟按钮，填写希望的日期和时间，等前台确认后再到店。"
+        },
+        "en": {
+          "q": "Near Zhongxiao Dunhua Station, how much is a 90-minute oil massage or Sleep SPA, and which should I book?",
+          "a": "Choose the oil massage for a full-body treatment with aromatherapy oils, at NT$2,700 per person. For a dry scalp, neck and shoulder massage without oil or water, choose Sleep SPA at NT$4,500 per person. Both last 90 minutes. On the homepage, select the 90-minute option under your chosen treatment and enter your preferred date and time. Wait for the front desk to confirm before your visit."
+        },
+        "ja": {
+          "q": "忠孝敦化駅近くで90分のマッサージを予約するなら、オイルマッサージと睡眠SPAはどう違いますか？料金はいくらですか？",
+          "a": "全身をアロマオイルでほぐしたい方には、オイルマッサージ（90分、お一人NT$2,700）がおすすめです。頭皮や首、肩を中心にほぐしたい方は、水もオイルも使わない睡眠SPA（90分、お一人NT$4,500）をお選びください。トップページでご希望のメニューの「90分」を選び、希望日時をご入力ください。受付からの予約確定の連絡をお待ちのうえ、ご来店ください。"
+        },
+        "ko": {
+          "q": "중샤오둔화역 근처에서 90분 마사지를 받으려는데, 오일 마사지와 수면 스파는 어떻게 다르고 가격은 얼마인가요?",
+          "a": "아로마 오일로 전신을 풀고 싶다면 오일 마사지(90분, 1인 NT$2,700)를 선택하세요. 두피와 목, 어깨를 집중적으로 풀고 싶다면 물과 오일을 쓰지 않는 수면 스파(90분, 1인 NT$4,500)가 적합합니다. 홈페이지에서 원하는 서비스 아래의 90분 버튼을 누르고 희망 날짜와 시간을 입력하세요. 예약 확정 안내를 받은 뒤 방문해 주세요."
+        }
+      }
+    },
+    {
       "id": "therapist-preference-booking",
       "date": "2026-12-12",
       "text": {
