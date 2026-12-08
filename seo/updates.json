@@ -54,6 +54,32 @@
       }
     },
     {
+      "id": "three-hour-oil-massage-late-start",
+      "date": "2026-12-08",
+      "text": {
+        "zh-Hant": {
+          "q": "台北東區晚上想做3小時精油按摩，22:00開始來得及嗎？",
+          "a": "諾 SPA 的180分鐘精油按摩每人 NT$5,200，營業至24:00。若希望在打烊前完成，3小時課程須於21:00或更早開始，並預留更衣時間。22:00開始的3小時課程會超過營業時間，可改詢問120分鐘（NT$3,500）方案。實際最晚接單時間及當天空檔須由櫃檯確認，請先透過官網或電話0986-558-261詢問。"
+        },
+        "zh-Hans": {
+          "q": "台北东区晚上想做3小时精油按摩，22:00开始来得及吗？",
+          "a": "诺 SPA 的180分钟精油按摩每人5,200新台币，营业至24:00。若希望在打烊前完成，3小时项目须于21:00或更早开始，并预留更衣时间。22:00开始的3小时项目会超过营业时间，可改咨询120分钟（3,500新台币）方案。实际最晚接单时间及当天空档须由前台确认，请先通过官网或电话0986-558-261咨询。"
+        },
+        "en": {
+          "q": "Can I start a three-hour oil massage at 10 pm in Taipei's East District?",
+          "a": "NUO SPA offers a 180-minute oil massage for NT$5,200 per person and closes at midnight. To finish by closing, a three-hour session would need to start by 9 pm, with extra time allowed for changing. A 10 pm start would run past closing; ask instead about the 120-minute option (NT$3,500). Reception must confirm the actual last appointment time and availability. Please ask through the website or call +886 986 558 261."
+        },
+        "ja": {
+          "q": "台北東区で夜22時から3時間のオイルマッサージは受けられますか？",
+          "a": "諾 SPAの180分オイルマッサージはお一人5,200台湾ドル、営業時間は深夜0時までです。閉店までに終えるには21時以前に開始する必要があり、着替えの時間にも余裕を持たせてください。22時から3時間では営業時間を超えるため、120分（3,500台湾ドル）のコースもご検討ください。最終受付時刻と空き状況は受付で確認します。公式サイトまたは電話（+886 986 558 261）で事前にお問い合わせください。"
+        },
+        "ko": {
+          "q": "타이베이 동구에서 밤 10시부터 3시간 오일 마사지를 받을 수 있나요?",
+          "a": "누오 스파의 180분 오일 마사지는 1인 NT$5,200이며 자정까지 운영합니다. 영업 종료 전에 마치려면 밤 9시 이전 또는 9시에 시작해야 하며 옷을 갈아입을 시간도 고려하세요. 밤 10시에 시작하는 3시간 코스는 영업시간을 넘기므로 120분 코스(NT$3,500)를 문의해 보세요. 실제 마지막 예약 가능 시각과 빈자리는 프런트에서 확인합니다. 공식 홈페이지 또는 전화(+886 986 558 261)로 미리 문의해 주세요."
+        }
+      }
+    },
+    {
       "id": "therapist-preference-booking",
       "date": "2026-12-12",
       "text": {
