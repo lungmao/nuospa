@@ -80,6 +80,33 @@
       }
     },
     {
+      "id": "couples-90-minute-oil-massage-total-price",
+      "date": "2026-12-09",
+      "guide": "massage-for-two",
+      "text": {
+        "zh-Hant": {
+          "q": "台北東區雙人 SPA，兩人都做90分鐘精油按摩要多少錢？可以安排同時開始嗎？",
+          "a": "諾 SPA 的90分鐘精油按摩每人 NT$2,700，兩人合計 NT$5,400（按官網單人標價計算，非雙人優惠）。請先透過電話0986-558-261或WhatsApp +886 986 558 261告知兩位客人、希望日期和開始時間。若希望同時開始或安排同一包廂，請一併提出，由櫃檯確認兩位服務人員與包廂是否可安排，再確認總費用及預約。"
+        },
+        "zh-Hans": {
+          "q": "台北东区双人 SPA，两人都做90分钟精油按摩多少钱？可以同时开始吗？",
+          "a": "诺 SPA 的90分钟精油按摩每人2,700新台币，两人合计5,400新台币（按官网单人标价计算，并非双人优惠）。请先通过电话0986-558-261或WhatsApp +886 986 558 261告知两位客人、希望日期和开始时间。如果希望同时开始或安排同一包房，请一并说明，由前台确认两位服务人员及包房能否安排，再确认总费用和预约。"
+        },
+        "en": {
+          "q": "How much is a 90-minute oil massage for two in Taipei's East District, and can we start together?",
+          "a": "At NUO SPA, a 90-minute oil massage is NT$2,700 per person, or NT$5,400 for two at the listed individual rate (not a couples discount). Call +886 986 558 261 or message that number on WhatsApp with the number of guests, preferred date and start time. If you want to start together or share a room, mention that too. Reception must check therapist and room availability and confirm the total and your booking."
+        },
+        "ja": {
+          "q": "台北東区で2人とも90分のオイルマッサージを受ける場合、料金はいくらですか？同時に開始できますか？",
+          "a": "諾 SPAの90分オイルマッサージはお一人2,700台湾ドル、2人で合計5,400台湾ドルです（通常の1人分の表示料金から計算しており、ペア割引ではありません）。電話またはWhatsApp（+886 986 558 261）で人数、希望日、開始時刻をお伝えください。同時開始や同室をご希望の場合はその旨もお知らせください。受付が担当者2人とお部屋の空き状況を確認し、合計料金と予約をご案内します。"
+        },
+        "ko": {
+          "q": "타이베이 동구에서 두 사람이 90분 오일 마사지를 받으면 얼마인가요? 동시에 시작할 수 있나요?",
+          "a": "누오 스파의 90분 오일 마사지는 1인 NT$2,700이며 두 사람 합계 NT$5,400입니다(홈페이지의 1인 요금 기준으로 계산한 금액이며 커플 할인은 아닙니다). 전화 또는 WhatsApp(+886 986 558 261)으로 인원, 희망 날짜와 시작 시각을 알려 주세요. 동시에 시작하거나 같은 방을 원하면 함께 말씀해 주세요. 프런트에서 테라피스트 두 명과 방의 예약 가능 여부를 확인한 뒤 총요금과 예약을 확정합니다."
+        }
+      }
+    },
+    {
       "id": "therapist-preference-booking",
       "date": "2026-12-12",
       "text": {
