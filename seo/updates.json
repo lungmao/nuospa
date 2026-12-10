@@ -107,6 +107,32 @@
       }
     },
     {
+      "id": "taipei-spa-booking-request-not-confirmed",
+      "date": "2026-12-10",
+      "text": {
+        "zh-Hant": {
+          "q": "在台北大安區預約 SPA 按摩，官網收到需求編號就代表有空位、預約成功了嗎？",
+          "a": "還沒有。諾 SPA 官網的日曆是用來提出希望日期及開始時間，不是即時空位查詢。送出後請保留需求編號，等待櫃檯確認時段與服務安排。沒有 LINE 帳號也能預約，可選電話或 WhatsApp 聯繫；若選 LINE，請加入官方帳號並傳送需求編號。若出發前仍未收到確認，可致電 0986-558-261 詢問。"
+        },
+        "zh-Hans": {
+          "q": "在台北大安区预约 SPA 按摩，官网收到需求编号就代表有空位、预约成功了吗？",
+          "a": "还没有。诺 SPA 官网日历用于提交希望的日期和开始时间，并不显示实时空位。提交后请保留需求编号，等待前台确认时段和服务安排。没有 LINE 账号也能预约，可以选择电话或 WhatsApp 联系；若选 LINE，请添加官方账号并发送需求编号。出发前若仍未收到确认，可致电 0986-558-261 咨询。"
+        },
+        "en": {
+          "q": "Does a NUO SPA booking request number mean my massage appointment in Taipei’s Da’an District is confirmed?",
+          "a": "Not yet. The NUO SPA website calendar lets you request a date and start time; it does not show live availability. Keep your request number and wait for reception to confirm the time and service arrangement. You do not need a LINE account to request a booking: choose phone or WhatsApp instead. If you choose LINE, add the official account and send your request number. If you have not received confirmation before leaving, call +886 986 558 261 to check."
+        },
+        "ja": {
+          "q": "台北・大安区のNUO SPAで予約リクエスト番号が発行されたら、空きがあり予約確定ということですか？",
+          "a": "いいえ、まだ確定ではありません。公式サイトのカレンダーは希望日と開始時刻を入力するためのもので、リアルタイムの空き状況ではありません。リクエスト番号を保管し、受付から日時とサービス内容の確認連絡をお待ちください。LINEアカウントがなくても電話やWhatsAppを選択して申し込めます。LINEを選んだ場合は公式アカウントを追加し、リクエスト番号を送信してください。出発前に確認が届かない場合は +886 986 558 261 にお電話ください。"
+        },
+        "ko": {
+          "q": "타이베이 다안구 NUO SPA에서 예약 요청 번호를 받으면 마사지 예약이 확정된 건가요?",
+          "a": "아직 확정된 것은 아닙니다. 공식 홈페이지의 달력은 희망 날짜와 시작 시각을 요청하기 위한 것이며 실시간 예약 가능 시간을 보여 주지 않습니다. 요청 번호를 보관하고 프런트에서 시간과 서비스 배정을 확인할 때까지 기다려 주세요. LINE 계정 없이도 전화나 WhatsApp을 선택하여 예약을 요청할 수 있습니다. LINE을 선택했다면 공식 계정을 추가하고 요청 번호를 보내 주세요. 출발 전까지 확정 연락을 받지 못했다면 +886 986 558 261로 문의하세요."
+        }
+      }
+    },
+    {
       "id": "therapist-preference-booking",
       "date": "2026-12-12",
       "text": {
