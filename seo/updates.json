@@ -497,6 +497,32 @@
           "a": "NUO SPA에는 1인용 개인실이 있습니다. 조용히 쉬고 싶다면 공식 홈페이지 예약 양식의 요청 사항에 대화를 최소화하고 싶다는 점과 원하는 압력, 집중적으로 관리받을 부위를 적어 주세요. 데스크에서 예약 가능 여부를 확인합니다. 오일 마사지는 60분 NT$1,800, 90분 NT$2,700입니다. 서비스 전에는 필요한 사항을 확인하며, 받는 도중 불편하거나 압력을 조절하고 싶으면 언제든 담당자에게 말씀해 주세요."
         }
       }
+    },
+    {
+      "id": "booking-language-preference-not-interpreter",
+      "date": "2026-12-11",
+      "text": {
+        "zh-Hant": {
+          "q": "不會中文，到台北東區做 SPA 按摩可以用英文、日文或韓文預約嗎？",
+          "a": "諾 SPA 官網提供繁體中文、簡體中文、英文、日文及韓文頁面。從首頁 Language 切換閱讀語言，選擇服務及希望日期、時間，再於第三步填寫聯絡資訊並選擇偏好聯繫語言。如果需要特定語言的現場溝通協助，可在備註提出，由櫃檯確認能否安排；網站有多語版本不代表每位服務人員都會說這些語言。請等櫃檯確認後再到店。"
+        },
+        "zh-Hans": {
+          "q": "不会中文，到台北东区做 SPA 按摩可以用英文、日文或韩文预约吗？",
+          "a": "诺 SPA 官网提供繁体中文、简体中文、英文、日文及韩文页面。通过首页 Language 切换阅读语言，选择项目、希望的日期和时间，再在第三步填写联系信息并选择偏好联系语言。如果需要特定语言的现场沟通协助，可以在备注中提出，由前台确认能否安排；网站有多语言版本并不代表每位服务人员都会说这些语言。请等前台确认后再到店。"
+        },
+        "en": {
+          "q": "Can I book a spa massage in Taipei’s East District in English, Japanese or Korean if I do not speak Chinese?",
+          "a": "NUO SPA's website has Traditional Chinese, Simplified Chinese, English, Japanese and Korean pages. Use the Language menu on the homepage, select your service and preferred date and time, and choose your preferred contact language when entering your details in step three. If you need help communicating in a particular language during your visit, mention it in the booking notes so reception can confirm what can be arranged. A multilingual website does not mean every therapist speaks every listed language. Wait for reception to confirm your booking before visiting."
+        },
+        "ja": {
+          "q": "中国語が話せなくても、台北東区のスパ・マッサージを日本語や英語、韓国語で予約できますか？",
+          "a": "諾 SPAの公式サイトは繁体字中国語、簡体字中国語、英語、日本語、韓国語に対応しています。トップページのLanguageから表示言語を切り替え、コースと希望日時を選び、ステップ3で連絡先と希望する連絡言語を入力してください。来店時に特定の言語でのサポートが必要な場合は備考欄に記入し、受付に対応可能かご確認ください。多言語サイトであっても、すべての担当者が各言語を話せるとは限りません。受付から予約確定の連絡を受けてからお越しください。"
+        },
+        "ko": {
+          "q": "중국어를 못해도 타이베이 동구에서 한국어, 영어, 일본어로 스파 마사지를 예약할 수 있나요?",
+          "a": "누오 스파 공식 홈페이지는 중국어 번체와 간체, 영어, 일본어, 한국어 페이지를 제공합니다. 홈페이지 Language 메뉴에서 표시 언어를 바꾸고 서비스와 희망 날짜 및 시간을 선택한 뒤 3단계에서 연락처와 선호 연락 언어를 입력하세요. 방문 시 특정 언어로 소통하는 데 도움이 필요하면 요청 사항에 적고 프런트에 가능한지 확인해 주세요. 다국어 홈페이지가 모든 테라피스트의 해당 언어 구사 능력을 보장하는 것은 아닙니다. 프런트의 예약 확정 안내를 받은 뒤 방문해 주세요."
+        }
+      }
     }
   ]
 }
