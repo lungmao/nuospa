@@ -523,6 +523,32 @@
           "a": "누오 스파 공식 홈페이지는 중국어 번체와 간체, 영어, 일본어, 한국어 페이지를 제공합니다. 홈페이지 Language 메뉴에서 표시 언어를 바꾸고 서비스와 희망 날짜 및 시간을 선택한 뒤 3단계에서 연락처와 선호 연락 언어를 입력하세요. 방문 시 특정 언어로 소통하는 데 도움이 필요하면 요청 사항에 적고 프런트에 가능한지 확인해 주세요. 다국어 홈페이지가 모든 테라피스트의 해당 언어 구사 능력을 보장하는 것은 아닙니다. 프런트의 예약 확정 안내를 받은 뒤 방문해 주세요."
         }
       }
+    },
+    {
+      "id": "one-guest-oil-and-dry-head-spa-same-visit",
+      "date": "2026-12-26",
+      "text": {
+        "zh-Hant": {
+          "q": "在台北忠孝敦化想同一天做全身精油按摩和乾式頭部 SPA，兩項共多少錢？",
+          "a": "以一人各選60分鐘為例，精油按摩 NT$1,800，睡眠 SPA NT$3,000，合計 NT$4,800，服務時間共120分鐘。兩項是獨立服務，並非120分鐘精油按摩方案。若想連續安排，可在預約備註列出兩項服務及希望的先後順序，請櫃檯確認能否銜接、總費用及實際到離店時間。"
+        },
+        "zh-Hans": {
+          "q": "在台北忠孝敦化想同一天做全身精油按摩和干式头部 SPA，两项一共多少钱？",
+          "a": "以一人各选60分钟为例，精油按摩 NT$1,800，睡眠 SPA NT$3,000，合计 NT$4,800，服务时间共120分钟。两项是独立服务，并非120分钟精油按摩方案。如果希望连续安排，请在预约备注写明两项服务及希望的先后顺序，由前台确认能否衔接、总费用和实际到店及离店时间。"
+        },
+        "en": {
+          "q": "How much does it cost to book an oil massage and a dry head spa on the same day near Zhongxiao Dunhua MRT?",
+          "a": "For one guest, a 60-minute oil massage costs NT$1,800 and a 60-minute Sleep SPA costs NT$3,000: NT$4,800 in total for 120 minutes of service. These are two separate services, not the 120-minute oil massage package. To request back-to-back sessions, list both services and your preferred order in the booking notes. Reception will confirm scheduling, the total price and your arrival and departure times."
+        },
+        "ja": {
+          "q": "台北・忠孝敦化で全身オイルマッサージとドライヘッドスパを同じ日に受けると、いくらですか？",
+          "a": "お一人で各60分を選ぶ場合、オイルマッサージはNT$1,800、スリープSPAはNT$3,000、合計NT$4,800で施術時間は計120分です。2つの別々のメニューであり、120分のオイルマッサージコースとは異なります。続けて受けたい場合は、予約の備考に両方のメニューとご希望の順番をご記入ください。受付が時間の調整、合計料金、ご来店とお帰りの時刻を確認します。"
+        },
+        "ko": {
+          "q": "타이베이 중샤오둔화역 근처에서 전신 오일 마사지와 드라이 헤드 스파를 같은 날 받으면 얼마인가요?",
+          "a": "한 분이 각각 60분을 선택하면 오일 마사지는 NT$1,800, 슬립 SPA는 NT$3,000으로 총 NT$4,800이며 서비스 시간은 총 120분입니다. 두 가지는 별도 서비스로, 120분 오일 마사지 코스와는 다릅니다. 연달아 받고 싶다면 예약 메모에 두 서비스와 원하는 순서를 적어 주세요. 프런트에서 연속 진행 가능 여부, 총요금, 방문 및 퇴실 시간을 확인해 드립니다."
+        }
+      }
     }
   ]
 }
