@@ -549,6 +549,32 @@
           "a": "한 분이 각각 60분을 선택하면 오일 마사지는 NT$1,800, 슬립 SPA는 NT$3,000으로 총 NT$4,800이며 서비스 시간은 총 120분입니다. 두 가지는 별도 서비스로, 120분 오일 마사지 코스와는 다릅니다. 연달아 받고 싶다면 예약 메모에 두 서비스와 원하는 순서를 적어 주세요. 프런트에서 연속 진행 가능 여부, 총요금, 방문 및 퇴실 시간을 확인해 드립니다."
         }
       }
+    },
+    {
+      "id": "massage-arrival-delay-before-appointment",
+      "date": "2026-12-27",
+      "text": {
+        "zh-Hant": {
+          "q": "下班後到台北東區做按摩，如果路上耽擱可能晚到，該怎麼辦？",
+          "a": "若預計無法準時到店，請先聯繫諾 SPA 櫃檯，告知原約時間及預計抵達時間，再確認原時段能否保留或是否需要改約。90 分鐘精油按摩的官網標價為 NT$2,700，遲到後的實際服務時間及費用請由櫃檯確認。從忠孝敦化站 3 號出口右轉直走約 3 分鐘，抵達 25 號後按 5 樓門鈴，搭電梯上樓。"
+        },
+        "zh-Hans": {
+          "q": "下班后到台北东区做按摩，如果路上耽搁可能晚到，该怎么办？",
+          "a": "若预计无法准时到店，请先联系诺 SPA 前台，告知原预约时间及预计抵达时间，再确认原时段能否保留或是否需要改约。90 分钟精油按摩的官网标价为 NT$2,700，迟到后的实际服务时间及费用请由前台确认。从忠孝敦化站 3 号出口右转直走约 3 分钟，抵达 25 号后按 5 楼门铃，搭电梯上楼。"
+        },
+        "en": {
+          "q": "What if I may be late for my after-work massage in Taipei’s East District?",
+          "a": "Contact NUO SPA reception before arriving if you expect a delay. Give your original appointment time and estimated arrival time, and ask whether the slot can be kept or needs to be rescheduled. The listed price for a 90-minute oil massage is NT$2,700; reception will confirm the actual service duration and fee if you arrive late. Turn right at Exit 3 of Zhongxiao Dunhua MRT Station and walk straight for about three minutes. At No. 25, ring the 5F doorbell and take the lift upstairs."
+        },
+        "ja": {
+          "q": "仕事帰りに台北東区でマッサージを予約していますが、到着が遅れそうな場合はどうすればよいですか？",
+          "a": "遅れそうな場合は、来店前にNUO SPAの受付へご連絡ください。予約時刻と到着予定時刻を伝え、予約枠を確保できるか、時間変更が必要かをご確認ください。90分のオイルマッサージの表示価格はNT$2,700です。遅刻時の実際の施術時間と料金は受付にご確認ください。忠孝敦化駅3番出口を右折し、約3分直進してください。25号に到着したら5階の呼び鈴を押し、エレベーターでお上がりください。"
+        },
+        "ko": {
+          "q": "퇴근 후 타이베이 동구에서 마사지를 예약했는데 늦을 것 같으면 어떻게 해야 하나요?",
+          "a": "늦을 것으로 예상되면 방문 전에 NUO SPA 접수처에 연락해 기존 예약 시간과 예상 도착 시간을 알려 주세요. 기존 예약 시간을 유지할 수 있는지 또는 변경해야 하는지 확인해 주세요. 90분 오일 마사지의 홈페이지 표시 가격은 NT$2,700이며, 지각 시 실제 이용 시간과 요금은 접수처에서 확인해 주세요. 중샤오둔화역 3번 출구에서 오른쪽으로 돌아 약 3분 직진한 뒤 25번 건물의 5층 초인종을 누르고 엘리베이터로 올라오세요."
+        }
+      }
     }
   ]
 }
