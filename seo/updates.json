@@ -601,6 +601,32 @@
           "a": "네. NUO SPA 공식 홈페이지의 LINE, WhatsApp 또는 Messenger 연락 링크를 이용해 희망 날짜, 대략적인 시간대, 인원수와 비교하고 싶은 코스를 접수처에 알려 주세요. 오일 마사지는 60분 NT$1,800, 90분 NT$2,700으로 차액은 NT$900입니다. 가능한 시간과 요금에 대한 안내를 받은 후 결정하시면 됩니다. 단순 문의를 위해 예약 요청을 먼저 제출할 필요는 없습니다."
         }
       }
+    },
+    {
+      "id": "morning-massage-before-lunch",
+      "date": "2026-12-29",
+      "text": {
+        "zh-Hant": {
+          "q": "台北忠孝敦化早上10點想做按摩，午餐前能安排60或90分鐘嗎？",
+          "a": "諾 SPA 營業時間為10:00–24:00。若櫃檯確認可於10:00開始，60分鐘精油按摩 NT$1,800 約11:00結束，90分鐘 NT$2,700 約11:30結束；請另留到店準備及離店時間。可先用官網的 LINE、WhatsApp 或 Messenger 告訴櫃檯日期、希望開始時間和午餐行程，再確認可安排的時段。"
+        },
+        "zh-Hans": {
+          "q": "台北忠孝敦化早上10点想做按摩，午餐前能安排60或90分钟吗？",
+          "a": "诺 SPA 营业时间为10:00–24:00。如果前台确认可于10:00开始，60分钟精油按摩 NT$1,800 约11:00结束，90分钟 NT$2,700 约11:30结束；请另留到店准备及离店时间。可先通过官网的 LINE、WhatsApp 或 Messenger 告知前台日期、希望开始的时间和午餐行程，再确认可安排的时段。"
+        },
+        "en": {
+          "q": "Can I get a 60- or 90-minute massage before lunch near Zhongxiao Dunhua, Taipei, starting at 10 a.m.?",
+          "a": "NUO SPA opens from 10:00 to midnight. If reception confirms a 10:00 start, a 60-minute oil massage (NT$1,800) finishes around 11:00 and a 90-minute massage (NT$2,700) around 11:30. Allow extra time for arrival, preparation and departure. Use the LINE, WhatsApp or Messenger links on our website to share your date, preferred start time and lunch plans, then confirm availability with reception."
+        },
+        "ja": {
+          "q": "台北・忠孝敦化で朝10時から、ランチ前に60分または90分のマッサージを受けられますか？",
+          "a": "諾 SPA の営業時間は10:00～24:00です。受付が10:00開始を確定できた場合、60分のオイルマッサージ（NT$1,800）は11:00頃、90分（NT$2,700）は11:30頃に終了します。来店時の準備や退店にも余裕を持ってください。公式サイトのLINE、WhatsApp、Messengerから希望日、開始時刻、ランチの予定を伝え、受付に空き状況をご確認ください。"
+        },
+        "ko": {
+          "q": "타이베이 중샤오둔화에서 오전 10시에 시작해 점심 전에 60분 또는 90분 마사지를 받을 수 있나요?",
+          "a": "NUO SPA의 영업시간은 10:00~24:00입니다. 카운터에서 오전 10시 시작을 확정하면 60분 오일 마사지(NT$1,800)는 11시경, 90분(NT$2,700)은 11시 30분경 종료됩니다. 도착 후 준비 및 퇴실 시간도 여유 있게 잡아 주세요. 공식 홈페이지의 LINE, WhatsApp 또는 Messenger로 날짜, 희망 시작 시간, 점심 일정을 알려 주시고 가능한 시간을 확인해 주세요."
+        }
+      }
     }
   ]
 }
