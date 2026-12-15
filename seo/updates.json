@@ -627,6 +627,33 @@
           "a": "NUO SPA의 영업시간은 10:00~24:00입니다. 카운터에서 오전 10시 시작을 확정하면 60분 오일 마사지(NT$1,800)는 11시경, 90분(NT$2,700)은 11시 30분경 종료됩니다. 도착 후 준비 및 퇴실 시간도 여유 있게 잡아 주세요. 공식 홈페이지의 LINE, WhatsApp 또는 Messenger로 날짜, 희망 시작 시간, 점심 일정을 알려 주시고 가능한 시간을 확인해 주세요."
         }
       }
+    },
+    {
+      "id": "add-companion-after-solo-booking",
+      "date": "2026-12-30",
+      "guide": "massage-for-two",
+      "text": {
+        "zh-Hant": {
+          "q": "原本預約一人按摩，朋友臨時想一起來忠孝敦化諾 SPA，怎麼追加？",
+          "a": "請先用官網的 LINE、WhatsApp 或 Messenger 聯繫櫃檯，提供原預約日期、開始時間及需求編號（如有），再告知同行者想選的服務與時長。若兩位都選60分鐘精油按摩，按官網單人標價 NT$1,800 計算，合計 NT$3,600。是否能同時開始或安排同一包廂，須由櫃檯確認；不要把原本一人的確認視為兩人均已預約。"
+        },
+        "zh-Hans": {
+          "q": "原本预约一人按摩，朋友临时想一起来忠孝敦化诺 SPA，怎么追加？",
+          "a": "请先通过官网的 LINE、WhatsApp 或 Messenger 联系前台，提供原预约日期、开始时间及需求编号（如有），再告知同行者想选的服务和时长。若两位都选60分钟精油按摩，按官网单人标价 NT$1,800 计算，合计 NT$3,600。能否同时开始或安排同一包厢，须由前台确认；不要把原本一人的确认视为两人均已预约。"
+        },
+        "en": {
+          "q": "I booked a solo massage in Zhongxiao Dunhua. How can I add a friend at NUO SPA?",
+          "a": "Contact reception through the LINE, WhatsApp or Messenger links on our website. Share your original appointment date, start time and request number if available, then tell us which service and duration your friend prefers. Two 60-minute oil massages cost NT$3,600 at the regular listed price of NT$1,800 each. Reception must confirm whether a simultaneous start or shared room can be arranged; confirmation for one guest does not confirm a booking for two."
+        },
+        "ja": {
+          "q": "忠孝敦化の諾 SPA で一人分を予約しました。急に友人も一緒に行きたい場合はどうすればよいですか？",
+          "a": "公式サイトの LINE、WhatsApp または Messenger から受付にご連絡ください。元の予約日、開始時刻、受付番号（お持ちの場合）と、ご友人の希望メニュー・所要時間をお伝えください。お二人とも60分のオイルマッサージなら、通常掲載料金は一人 NT$1,800、合計 NT$3,600 です。同時開始や同室の可否は受付が確認します。一人分の予約確定は二人分の予約確定を意味しません。"
+        },
+        "ko": {
+          "q": "중샤오둔화 NUO SPA에 혼자 마사지 예약을 했는데 친구도 함께 가고 싶다면 어떻게 추가하나요?",
+          "a": "공식 홈페이지의 LINE, WhatsApp 또는 Messenger를 통해 프런트에 문의해 주세요. 기존 예약 날짜, 시작 시간, 요청 번호(있는 경우)와 친구가 원하는 서비스 및 소요 시간을 알려 주세요. 두 분 모두 60분 오일 마사지를 선택하면 홈페이지 정상 표시 가격은 1인 NT$1,800, 합계 NT$3,600입니다. 동시 시작이나 같은 룸 이용 가능 여부는 프런트의 확인이 필요합니다. 한 사람의 예약 확정은 두 사람의 예약 확정을 의미하지 않습니다."
+        }
+      }
     }
   ]
 }
