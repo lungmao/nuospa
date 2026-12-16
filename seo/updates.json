@@ -654,6 +654,32 @@
           "a": "공식 홈페이지의 LINE, WhatsApp 또는 Messenger를 통해 프런트에 문의해 주세요. 기존 예약 날짜, 시작 시간, 요청 번호(있는 경우)와 친구가 원하는 서비스 및 소요 시간을 알려 주세요. 두 분 모두 60분 오일 마사지를 선택하면 홈페이지 정상 표시 가격은 1인 NT$1,800, 합계 NT$3,600입니다. 동시 시작이나 같은 룸 이용 가능 여부는 프런트의 확인이 필요합니다. 한 사람의 예약 확정은 두 사람의 예약 확정을 의미하지 않습니다."
         }
       }
+    },
+    {
+      "id": "new-years-eve-spa-hours-price-confirmation",
+      "date": "2026-12-31",
+      "text": {
+        "zh-Hant": {
+          "q": "跨年當天想在台北東區做 SPA 按摩，怎麼先確認營業時間和價格？",
+          "a": "諾 SPA 官網一般營業時間為 10:00–24:00，精油按摩 60 分鐘 NT$1,800、90 分鐘 NT$2,700。跨年或元旦有行程安排時，請先透過 LINE、WhatsApp 或 Messenger 告知日期、人數、希望的服務與開始時間，向櫃檯確認當日營業安排、總費用和可預約時段，再安排前往忠孝敦化站附近的門市。"
+        },
+        "zh-Hans": {
+          "q": "跨年当天想在台北东区做 SPA 按摩，怎么先确认营业时间和价格？",
+          "a": "诺 SPA 官网一般营业时间为 10:00–24:00，精油按摩 60 分钟 NT$1,800、90 分钟 NT$2,700。跨年或元旦有行程安排时，请先通过 LINE、WhatsApp 或 Messenger 告知日期、人数、希望的服务与开始时间，向前台确认当天营业安排、总费用和可预约时段，再安排前往忠孝敦化站附近的门店。"
+        },
+        "en": {
+          "q": "How can I check opening hours and massage prices in Taipei's East District on New Year's Eve?",
+          "a": "NUO SPA lists regular opening hours of 10:00–24:00, with oil massage at NT$1,800 for 60 minutes and NT$2,700 for 90 minutes. If planning a visit on New Year's Eve or New Year's Day, contact us via LINE, WhatsApp or Messenger with your date, party size, preferred treatment and start time. Confirm holiday opening hours, the total price and availability with reception before visiting our location near Zhongxiao Dunhua Station."
+        },
+        "ja": {
+          "q": "大晦日に台北東区でスパ・マッサージを受けたいとき、営業時間と料金はどう確認すればよいですか？",
+          "a": "NUO SPAの通常営業時間は10:00〜24:00で、オイルマッサージは60分NT$1,800、90分NT$2,700です。大晦日や元日にご利用を予定されている場合は、LINE、WhatsAppまたはMessengerで希望日、人数、メニュー、開始時刻をお知らせください。当日の営業時間、合計料金、予約可能な時間を受付に確認してから、忠孝敦化駅近くの店舗へお越しください。"
+        },
+        "ko": {
+          "q": "연말에 타이베이 동구에서 스파 마사지를 받으려면 영업시간과 요금을 어떻게 확인하나요?",
+          "a": "NUO SPA의 일반 영업시간은 10:00~24:00이며 오일 마사지는 60분 NT$1,800, 90분 NT$2,700입니다. 12월 31일이나 1월 1일에 방문하실 예정이라면 LINE, WhatsApp 또는 Messenger로 희망 날짜, 인원, 코스, 시작 시간을 알려 주세요. 당일 영업시간과 총요금, 예약 가능 시간을 프런트에 확인한 후 중샤오둔화역 근처 매장으로 방문해 주세요."
+        }
+      }
     }
   ]
 }
