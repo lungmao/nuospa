@@ -680,6 +680,32 @@
           "a": "NUO SPA의 일반 영업시간은 10:00~24:00이며 오일 마사지는 60분 NT$1,800, 90분 NT$2,700입니다. 12월 31일이나 1월 1일에 방문하실 예정이라면 LINE, WhatsApp 또는 Messenger로 희망 날짜, 인원, 코스, 시작 시간을 알려 주세요. 당일 영업시간과 총요금, 예약 가능 시간을 프런트에 확인한 후 중샤오둔화역 근처 매장으로 방문해 주세요."
         }
       }
+    },
+    {
+      "id": "three-guests-massage-inquiry",
+      "date": "2027-01-01",
+      "text": {
+        "zh-Hant": {
+          "q": "三位朋友想在台北東區一起做按摩，要怎麼詢問時間與費用？",
+          "a": "請先透過諾 SPA 官網的 LINE、WhatsApp 或 Messenger 告知櫃檯人數、希望到店的日期與時段，以及每位想選的服務。若三位都選60分鐘精油按摩，依官網現行單人價 NT$1,800 計算，合計 NT$5,400。是否能同時開始、如何安排包廂及老師，都需由櫃檯確認；也可以先詢問分批開始的方式，不必先分別送出三筆預約需求。"
+        },
+        "zh-Hans": {
+          "q": "三位朋友想在台北东区一起做按摩，怎么咨询时间和费用？",
+          "a": "请先通过诺 SPA 官网的 LINE、WhatsApp 或 Messenger 告知前台人数、希望到店的日期和时段，以及每位想选的服务。如果三位都选择60分钟精油按摩，按官网现行单人价 NT$1,800 计算，合计 NT$5,400。能否同时开始、如何安排包间和按摩师，都需要前台确认；也可以先咨询分批开始的方式，不必先分别提交三笔预约需求。"
+        },
+        "en": {
+          "q": "How can three friends ask about massage times and prices in Taipei’s East District?",
+          "a": "Contact NUO SPA reception through LINE, WhatsApp or Messenger on our website. Share the number of guests, preferred date and time, and each person’s service choice. If all three choose the 60-minute oil massage, the current listed price is NT$1,800 per person, or NT$5,400 in total. Simultaneous start times, room and practitioner arrangements require confirmation. You can also ask about staggered starts without submitting three separate booking requests first."
+        },
+        "ja": {
+          "q": "友人3人で台北東区のマッサージを受けたいとき、時間と料金はどう問い合わせればよいですか？",
+          "a": "諾 SPAの公式サイトにあるLINE、WhatsAppまたはMessengerから、人数、希望日・時間帯、各自の希望コースを受付にお伝えください。3人とも60分のオイルマッサージを選ぶ場合、現在の掲載料金は1人NT$1,800、合計NT$5,400です。同時スタート、個室、担当者の手配は受付による確認が必要です。時間をずらして始める方法も相談でき、先に3件の予約リクエストを別々に送る必要はありません。"
+        },
+        "ko": {
+          "q": "친구 세 명이 타이베이 동구에서 함께 마사지를 받으려면 시간과 요금을 어떻게 문의하나요?",
+          "a": "NUO SPA 공식 홈페이지의 LINE, WhatsApp 또는 Messenger로 인원, 희망 날짜와 시간대, 각자 원하는 코스를 프런트에 알려 주세요. 세 분 모두 60분 오일 마사지를 선택하면 현재 홈페이지 요금은 1인 NT$1,800, 총 NT$5,400입니다. 동시 시작 가능 여부와 객실 및 담당자 배정은 프런트의 확인이 필요합니다. 시작 시간을 나누는 방법도 먼저 문의할 수 있으며 예약 요청 세 건을 따로 제출할 필요는 없습니다."
+        }
+      }
     }
   ]
 }
