@@ -706,6 +706,32 @@
           "a": "NUO SPA 공식 홈페이지의 LINE, WhatsApp 또는 Messenger로 인원, 희망 날짜와 시간대, 각자 원하는 코스를 프런트에 알려 주세요. 세 분 모두 60분 오일 마사지를 선택하면 현재 홈페이지 요금은 1인 NT$1,800, 총 NT$5,400입니다. 동시 시작 가능 여부와 객실 및 담당자 배정은 프런트의 확인이 필요합니다. 시작 시간을 나누는 방법도 먼저 문의할 수 있으며 예약 요청 세 건을 따로 제출할 필요는 없습니다."
         }
       }
+    },
+    {
+      "id": "oil-massage-areas-to-avoid",
+      "date": "2027-01-02",
+      "text": {
+        "zh-Hant": {
+          "q": "第一次在台北東區做精油按摩，有些部位不想被按摩，可以先說嗎？",
+          "a": "可以。諾 SPA 的60分鐘精油按摩為 NT$1,800，90分鐘為 NT$2,700。預約時可先用官網 LINE、WhatsApp 或 Messenger 詢問，開始前再和老師確認希望加強或避開的部位及力道。過程中若想改變力道、避開某個部位或暫停，也可以直接告訴老師。"
+        },
+        "zh-Hans": {
+          "q": "第一次在台北东区做精油按摩，有些部位不想被按摩，可以先说吗？",
+          "a": "可以。诺 SPA 的60分钟精油按摩为 NT$1,800，90分钟为 NT$2,700。预约时可先通过官网 LINE、WhatsApp 或 Messenger 咨询，开始前再和老师确认希望加强或避开的部位及力度。过程中如果想调整力度、避开某个部位或暂停，也可以直接告诉老师。"
+        },
+        "en": {
+          "q": "For my first oil massage in Taipei’s East District, can I ask the therapist to avoid certain areas?",
+          "a": "Yes. At NUO SPA, a 60-minute oil massage costs NT$1,800 and 90 minutes costs NT$2,700. You can ask via LINE, WhatsApp or Messenger on our website before booking. Before the session, discuss which areas to focus on or avoid and your preferred pressure with your therapist. During the session, you can also ask to change the pressure, avoid an area or pause."
+        },
+        "ja": {
+          "q": "台北東区で初めてオイルマッサージを受けます。触れてほしくない部位を事前に伝えられますか？",
+          "a": "はい。NUO SPAのオイルマッサージは60分NT$1,800、90分NT$2,700です。予約前に公式サイトのLINE、WhatsApp、Messengerからご相談いただけます。施術前に、重点的にほぐしてほしい部位や避けてほしい部位、力加減を担当者にお伝えください。施術中も力加減の変更、部位の変更、中断をご希望の場合はお申し出ください。"
+        },
+        "ko": {
+          "q": "타이베이 동구에서 처음 오일 마사지를 받는데, 마사지받고 싶지 않은 부위를 미리 말해도 되나요?",
+          "a": "네. NUO SPA의 오일 마사지는 60분 NT$1,800, 90분 NT$2,700입니다. 예약 전 공식 홈페이지의 LINE, WhatsApp 또는 Messenger로 문의할 수 있습니다. 시작 전에 집중적으로 받고 싶은 부위와 피하고 싶은 부위, 원하는 압력을 담당 테라피스트와 확인해 주세요. 진행 중에도 압력을 조절하거나 특정 부위를 피하거나 잠시 중단해 달라고 요청할 수 있습니다."
+        }
+      }
     }
   ]
 }
