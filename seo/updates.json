@@ -758,6 +758,266 @@
           "a": "공식 홈페이지에서 예약 성공 화면이 표시되고 예약 번호가 발급되면 그 화면과 예약 날짜·타이베이 현지 시각, 코스, 주소를 캡처해 저장해 두세요. 주소는 타이베이시 다안구 仁愛路四段151巷25號 5층입니다. 중샤오둔화역 3번 출구에서 오른쪽으로 약 3분 직진한 뒤 5층 초인종을 누르고 엘리베이터로 올라오세요. 인터넷 연결이 없을 때는 저장한 예약 번호를 프런트에 보여 주고 확인받을 수 있으므로 다시 예약할 필요가 없습니다. 시간 변경이 필요하거나 성공 화면과 예약 번호를 아직 확인하지 못했다면 출발 전에 인터넷에 연결해 공식 홈페이지의 문의 채널로 연락하세요."
         }
       }
+    },
+    {
+      "id": "taipei-oil-massage-full-price-menu",
+      "date": "2027-01-04",
+      "text": {
+        "zh-Hant": {
+          "q": "台北東區精油按摩60、90、120、180分鐘各多少錢？",
+          "a": "諾 SPA 的精油按摩單人價格為60分鐘 NT$1,600、90分鐘 NT$2,300、120分鐘 NT$3,100、180分鐘 NT$4,300。可依行程與預算在官網選擇時間，查看預約時段。"
+        },
+        "zh-Hans": {
+          "q": "台北东区精油按摩60、90、120、180分钟分别多少钱？",
+          "a": "诺 SPA 的精油按摩单人价格为60分钟 NT$1,600、90分钟 NT$2,300、120分钟 NT$3,100、180分钟 NT$4,300。可根据行程和预算在官网选择时长，查看预约时段。"
+        },
+        "en": {
+          "q": "How much do 60-, 90-, 120- and 180-minute oil massages cost in Taipei’s East District?",
+          "a": "At NUO SPA, oil massage prices per person are NT$1,600 for 60 minutes, NT$2,300 for 90, NT$3,100 for 120 and NT$4,300 for 180. Choose the duration that fits your schedule and budget on our website and check available booking times."
+        },
+        "ja": {
+          "q": "台北東区のオイルマッサージは60分、90分、120分、180分でそれぞれいくらですか？",
+          "a": "諾 SPAのオイルマッサージはお一人60分 NT$1,600、90分 NT$2,300、120分 NT$3,100、180分 NT$4,300です。ご予算や予定に合わせて公式サイトでコース時間を選び、予約可能な時間をご確認ください。"
+        },
+        "ko": {
+          "q": "타이베이 동구 오일 마사지 60분, 90분, 120분, 180분 가격은 각각 얼마인가요?",
+          "a": "누오 스파의 1인 오일 마사지 요금은 60분 NT$1,600, 90분 NT$2,300, 120분 NT$3,100, 180분 NT$4,300입니다. 일정과 예산에 맞춰 홈페이지에서 코스 시간과 예약 가능 시간대를 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "sleep-spa-all-duration-prices",
+      "date": "2027-01-05",
+      "text": {
+        "zh-Hant": {
+          "q": "台北睡眠 SPA 有哪些時間方案？需要洗頭嗎？",
+          "a": "諾 SPA 的睡眠 SPA 為60分鐘 NT$3,000、90分鐘 NT$4,500、120分鐘 NT$6,000。採乾式頭部與肩頸按摩，不用水、不用油，也不包含洗頭。可從官網選擇適合的時間方案。"
+        },
+        "zh-Hans": {
+          "q": "台北睡眠 SPA 有哪些时长方案？需要洗头吗？",
+          "a": "诺 SPA 的睡眠 SPA 为60分钟 NT$3,000、90分钟 NT$4,500、120分钟 NT$6,000。采用干式头部和肩颈按摩，不用水、不用油，也不包含洗头。可在官网选择合适的时长。"
+        },
+        "en": {
+          "q": "What are the dry head spa options in Taipei, and does Sleep SPA include hair washing?",
+          "a": "NUO SPA’s Sleep SPA costs NT$3,000 for 60 minutes, NT$4,500 for 90 and NT$6,000 for 120. It is a dry scalp, neck and shoulder massage with no water, oil or hair washing. Choose your preferred duration on the official website."
+        },
+        "ja": {
+          "q": "台北の睡眠SPAには何分コースがありますか？洗髪は含まれますか？",
+          "a": "諾 SPAの睡眠SPAは60分 NT$3,000、90分 NT$4,500、120分 NT$6,000です。頭皮や首・肩をほぐすドライヘッドスパで、水やオイルを使わず、洗髪も含まれません。公式サイトでお好みのコース時間をお選びください。"
+        },
+        "ko": {
+          "q": "타이베이 수면 스파는 몇 분 코스가 있으며 샴푸도 포함되나요?",
+          "a": "누오 스파의 수면 스파는 60분 NT$3,000, 90분 NT$4,500, 120분 NT$6,000입니다. 두피와 목, 어깨를 관리하는 드라이 마사지로 물과 오일을 사용하지 않으며 샴푸도 포함되지 않습니다. 홈페이지에서 원하는 코스 시간을 선택하세요."
+        }
+      }
+    },
+    {
+      "id": "nuo-spa-aa-oil-linari-fragrance",
+      "date": "2027-01-06",
+      "text": {
+        "zh-Hant": {
+          "q": "諾 SPA 使用什麼按摩精油？店內香氛與按摩油一樣嗎？",
+          "a": "諾 SPA 使用英國 Aromatherapy Associates（AA）芳療精油與專業基底油，空間香氛為 LINARI。空間香氛與按摩使用的油品是不同用途；可在服務開始前向老師了解本次使用的產品與香氣。"
+        },
+        "zh-Hans": {
+          "q": "诺 SPA 使用什么按摩精油？店内香氛和按摩油一样吗？",
+          "a": "诺 SPA 使用英国 Aromatherapy Associates（AA）芳疗精油和专业基础油，空间香氛为 LINARI。空间香氛和按摩油的用途不同；可在服务开始前向按摩师了解本次使用的产品和香气。"
+        },
+        "en": {
+          "q": "Which massage oils and room fragrances does NUO SPA use?",
+          "a": "NUO SPA uses Aromatherapy Associates (AA) aromatherapy oils from the UK and professional carrier oils. LINARI is used for ambient fragrance. The room fragrance and massage oils serve different purposes; ask your therapist about the products and scents for your session before starting."
+        },
+        "ja": {
+          "q": "諾 SPAではどのマッサージオイルを使っていますか？室内の香りは同じものですか？",
+          "a": "諾 SPAでは英国のAromatherapy Associates（AA）のアロマオイルとプロ用のキャリアオイルを使用し、空間の香りにはLINARIを採用しています。室内の香りと施術用オイルは用途が異なります。施術前に担当者へ使用する製品や香りをご確認いただけます。"
+        },
+        "ko": {
+          "q": "누오 스파는 어떤 마사지 오일과 실내 향을 사용하나요?",
+          "a": "누오 스파는 영국 Aromatherapy Associates(AA)의 아로마 오일과 전문 캐리어 오일을 사용하며 실내 향은 LINARI를 사용합니다. 실내 방향 제품과 마사지 오일은 용도가 다릅니다. 시작 전에 담당자에게 사용할 제품과 향을 문의하세요."
+        }
+      }
+    },
+    {
+      "id": "line-messenger-whatsapp-contact-choice",
+      "date": "2027-01-07",
+      "text": {
+        "zh-Hant": {
+          "q": "想詢問忠孝敦化按摩時段，LINE、Messenger 或 WhatsApp 要用哪個？",
+          "a": "諾 SPA 以 LINE 官方帳號為主要聯絡入口，Facebook Messenger 為第二入口，海外旅客也可使用 WhatsApp。可從官網的聯絡按鈕進入，提供人數、服務、希望的日期和開始時間；若要直接預約，也可使用官網預約功能。"
+        },
+        "zh-Hans": {
+          "q": "想咨询忠孝敦化按摩时段，应该用 LINE、Messenger 还是 WhatsApp？",
+          "a": "诺 SPA 以 LINE 官方账号为主要联系入口，Facebook Messenger 为第二入口，海外游客也可使用 WhatsApp。可从官网联系按钮进入，提供人数、服务、希望的日期和开始时间；也可使用官网直接预约。"
+        },
+        "en": {
+          "q": "Should I use LINE, Messenger or WhatsApp to ask about massage availability near Zhongxiao Dunhua?",
+          "a": "LINE is NUO SPA’s primary messaging channel, followed by Facebook Messenger. International visitors can also use WhatsApp. Open the contact links on our website and tell us your group size, service, preferred date and start time. You can also book directly through the website."
+        },
+        "ja": {
+          "q": "忠孝敦化駅近くのマッサージの空き時間はLINE、Messenger、WhatsAppのどれで問い合わせればよいですか？",
+          "a": "諾 SPAの主な連絡手段は公式LINE、次いでFacebook Messengerです。海外からのお客様はWhatsAppもご利用いただけます。公式サイトの連絡ボタンから人数、希望メニュー、日付、開始時刻をお伝えください。公式サイトで直接予約することもできます。"
+        },
+        "ko": {
+          "q": "중샤오둔화역 근처 마사지 예약 가능 시간은 LINE, Messenger, WhatsApp 중 어디로 문의하면 되나요?",
+          "a": "누오 스파의 주요 문의 채널은 공식 LINE이며 Facebook Messenger가 두 번째 채널입니다. 해외 여행객은 WhatsApp도 이용할 수 있습니다. 홈페이지 연락 버튼으로 인원, 서비스, 희망 날짜와 시작 시각을 알려 주세요. 홈페이지에서 직접 예약할 수도 있습니다."
+        }
+      }
+    },
+    {
+      "id": "walk-in-massage-east-district",
+      "date": "2027-01-08",
+      "text": {
+        "zh-Hant": {
+          "q": "在台北東區逛街時突然想按摩，沒預約可以直接過去嗎？",
+          "a": "諾 SPA 每天10:00至24:00營業，但營業中不代表一定有空位。臨時想按摩，建議先用官網聯絡入口告知人數、希望的服務及抵達時間，確認是否有合適時段，以免白跑一趟。"
+        },
+        "zh-Hans": {
+          "q": "在台北东区逛街时突然想按摩，没有预约可以直接过去吗？",
+          "a": "诺 SPA 每天10:00至24:00营业，但营业中不代表一定有空位。临时想按摩，建议先通过官网联系入口告知人数、希望的服务和到达时间，确认是否有合适时段，以免白跑一趟。"
+        },
+        "en": {
+          "q": "Can I walk in for a massage while shopping in Taipei’s East District?",
+          "a": "NUO SPA is open daily from 10 am to midnight, but opening hours do not guarantee an available appointment. For a last-minute massage, message us through the website with your group size, preferred service and estimated arrival time to check availability before visiting."
+        },
+        "ja": {
+          "q": "台北東区で買い物中にマッサージを受けたくなったら、予約なしで行けますか？",
+          "a": "諾 SPAは毎日10時から深夜0時まで営業していますが、営業時間内でも空きがあるとは限りません。当日のご利用をご希望の場合は、公式サイトの連絡先から人数、希望メニュー、到着予定時刻をお知らせいただき、空き状況をご確認ください。"
+        },
+        "ko": {
+          "q": "타이베이 동구에서 쇼핑하다 갑자기 마사지가 받고 싶으면 예약 없이 방문할 수 있나요?",
+          "a": "누오 스파는 매일 오전 10시부터 자정까지 운영하지만 영업 중이라고 항상 빈자리가 있는 것은 아닙니다. 당일 이용을 원하면 홈페이지 연락 버튼으로 인원, 희망 서비스, 도착 예정 시각을 알려 주고 방문 전 가능 여부를 확인해 주세요."
+        }
+      }
+    },
+    {
+      "id": "fifth-floor-elevator-access-needs",
+      "date": "2027-01-09",
+      "text": {
+        "zh-Hant": {
+          "q": "諾 SPA 在五樓，需要爬樓梯嗎？同行者行動不便要怎麼詢問？",
+          "a": "到仁愛路四段151巷25號後，直接按5樓門鈴，可搭電梯至5樓，不必先到3樓。若同行者使用輪椅、助行器或有特殊通行需求，請先聯絡櫃檯確認入口與電梯是否符合個別需求。"
+        },
+        "zh-Hans": {
+          "q": "诺 SPA 在五楼，需要爬楼梯吗？同行者行动不便该怎么咨询？",
+          "a": "到仁爱路四段151巷25号后，直接按5楼门铃，可乘电梯到5楼，不必先去3楼。如同行者使用轮椅、助行器或有特殊通行需求，请先联系前台确认入口和电梯是否符合个人需求。"
+        },
+        "en": {
+          "q": "Is there a lift to NUO SPA on the fifth floor, and how can I check access needs?",
+          "a": "At No. 25, Lane 151, Section 4, Ren’ai Road, ring the fifth-floor doorbell and take the lift to 5F. There is no need to check in on 3F. If you use a wheelchair, walking aid or have other access needs, contact reception beforehand to check whether the entrance and lift suit your needs."
+        },
+        "ja": {
+          "q": "諾 SPAの5階へはエレベーターで行けますか？移動に配慮が必要な場合はどうすればよいですか？",
+          "a": "仁愛路四段151巷25号に着いたら5階の呼び鈴を押し、エレベーターで5階へお上がりください。3階での受付は不要です。車椅子や歩行補助具をご使用の場合など、移動に配慮が必要な方は入口やエレベーターがご自身の条件に合うか、事前に受付へご確認ください。"
+        },
+        "ko": {
+          "q": "누오 스파 5층까지 엘리베이터로 갈 수 있나요? 이동에 도움이 필요한 경우 어떻게 문의하나요?",
+          "a": "仁愛路四段151巷25號에 도착하면 5층 초인종을 누르고 엘리베이터로 5층까지 올라오세요. 3층에서 먼저 접수할 필요는 없습니다. 휠체어나 보행 보조기를 이용하거나 별도 접근 지원이 필요하다면 출입구와 엘리베이터가 개인의 필요에 맞는지 미리 문의해 주세요."
+        }
+      }
+    },
+    {
+      "id": "spa-treatment-arrival-and-tea-service",
+      "date": "2027-01-10",
+      "text": {
+        "zh-Hant": {
+          "q": "第一次到諾 SPA，進包廂前與按摩結束後有哪些流程？",
+          "a": "抵達5樓後由櫃檯迎接，換拖鞋並放置鞋子，了解當次香氛及精油，再進入包廂接受所選服務。服務結束後可享用茶飲。若後面還有行程，建議在按摩時間之外預留更衣及離店所需時間。"
+        },
+        "zh-Hans": {
+          "q": "第一次到诺 SPA，进入包房前和按摩结束后有什么流程？",
+          "a": "抵达5楼后由前台迎接，换拖鞋并放置鞋子，了解当次香氛和精油，再进入包房接受所选服务。服务结束后可享用茶饮。如果之后还有行程，建议在按摩时间之外预留更衣和离店时间。"
+        },
+        "en": {
+          "q": "What happens before and after a first appointment at NUO SPA?",
+          "a": "On arrival at 5F, reception welcomes you, you change into slippers and store your shoes, and you can learn about the scents and oils before entering your treatment room. Tea is available after your session. If you have another engagement, allow extra time for changing and leaving beyond the massage duration."
+        },
+        "ja": {
+          "q": "初めて諾 SPAを利用するとき、施術前後はどのような流れですか？",
+          "a": "5階に到着すると受付がお迎えし、スリッパに履き替えて靴を収納します。香りやオイルの説明を受けた後、個室でご予約のメニューを受けます。施術後にはお茶をご用意しています。次の予定がある場合は、着替えや退店の時間も含めて余裕を持ってお越しください。"
+        },
+        "ko": {
+          "q": "누오 스파 첫 방문 시 마사지 전후 절차는 어떻게 되나요?",
+          "a": "5층에 도착하면 직원이 맞이하고 슬리퍼로 갈아 신은 뒤 신발을 보관합니다. 향과 오일에 대한 안내를 받고 관리실에서 선택한 서비스를 받습니다. 서비스 후에는 차를 드실 수 있습니다. 다음 일정이 있다면 마사지 외에 옷을 갈아입고 퇴실할 시간도 여유 있게 잡으세요."
+        }
+      }
+    },
+    {
+      "id": "two-person-facial-and-oil-massage",
+      "date": "2027-01-11",
+      "text": {
+        "zh-Hant": {
+          "q": "在台北大安區兩個人想分別做臉部保養和精油按摩，可以一起預約嗎？",
+          "a": "可提出兩項不同服務的預約需求。例如一位選基礎臉部保養 NT$3,500，另一位選90分鐘精油按摩 NT$2,300，按單人標價合計 NT$5,800。臉部保養不以固定分鐘數標價，請先詢問同時開始及各自結束時間的安排。"
+        },
+        "zh-Hans": {
+          "q": "在台北大安区两个人想分别做面部护理和精油按摩，可以一起预约吗？",
+          "a": "可提出两项不同服务的预约需求。例如一位选择基础面部护理 NT$3,500，另一位选择90分钟精油按摩 NT$2,300，按单人标价合计 NT$5,800。面部护理不按固定分钟数标价，请先咨询同时开始及各自结束时间的安排。"
+        },
+        "en": {
+          "q": "Can two guests book different treatments, a facial and an oil massage, in Taipei’s Da’an District?",
+          "a": "You can request two different services. For example, a basic facial at NT$3,500 and a 90-minute oil massage at NT$2,300 total NT$5,800 at individual list prices. The facial is not priced by a fixed number of minutes, so ask reception about simultaneous starts and expected finish times."
+        },
+        "ja": {
+          "q": "台北大安区で2人がフェイシャルとオイルマッサージを別々に予約できますか？",
+          "a": "異なるメニューで2名分の予約をご相談いただけます。例えばベーシックフェイシャル NT$3,500と90分オイルマッサージ NT$2,300なら、通常の1人料金から計算した合計はNT$5,800です。フェイシャルは固定の分数で料金設定していないため、同時開始や終了予定時刻は事前に受付へご確認ください。"
+        },
+        "ko": {
+          "q": "타이베이 다안구에서 두 사람이 각각 얼굴 관리와 오일 마사지를 함께 예약할 수 있나요?",
+          "a": "두 가지 다른 서비스를 함께 요청할 수 있습니다. 예를 들어 베이직 페이셜 케어 NT$3,500과 90분 오일 마사지 NT$2,300의 1인 표시 요금 합계는 NT$5,800입니다. 얼굴 관리는 고정된 시간 기준으로 가격이 표시되지 않으므로 동시 시작과 각 종료 예정 시각을 미리 문의하세요."
+        }
+      }
+    },
+    {
+      "id": "massage-pressure-adjust-during-session",
+      "date": "2027-01-12",
+      "text": {
+        "zh-Hant": {
+          "q": "在忠孝敦化做精油按摩，過程中覺得力道太重或太輕，可以調整嗎？",
+          "a": "可以。按摩開始前先告訴老師偏好的力道；服務過程中若想更輕或更重，可以隨時提出。若感到不舒服，請立即告知老師暫停，不必勉強忍耐。"
+        },
+        "zh-Hans": {
+          "q": "在忠孝敦化做精油按摩，过程中觉得力度太重或太轻，可以调整吗？",
+          "a": "可以。按摩开始前先告诉按摩师偏好的力度；服务过程中如果想更轻或更重，可以随时提出。如果感到不舒服，请立即告知按摩师暂停，不必勉强忍耐。"
+        },
+        "en": {
+          "q": "Can I ask my massage therapist near Zhongxiao Dunhua to adjust the pressure during a session?",
+          "a": "Yes. Tell your therapist your preferred pressure before the oil massage begins. You can ask for lighter or firmer pressure at any point. If you feel uncomfortable, ask your therapist to pause immediately; there is no need to tolerate discomfort."
+        },
+        "ja": {
+          "q": "忠孝敦化のオイルマッサージ中に力加減を変えてもらえますか？",
+          "a": "はい。始める前にお好みの力加減を担当者へお伝えください。施術中でも弱め・強めのご希望をいつでもお伝えいただけます。不快に感じた場合は無理に我慢せず、すぐに中断をお申し出ください。"
+        },
+        "ko": {
+          "q": "중샤오둔화에서 오일 마사지 중 압이 너무 강하거나 약하면 조절할 수 있나요?",
+          "a": "네. 시작 전에 선호하는 압을 담당자에게 알려 주세요. 서비스 중에도 더 약하게 또는 더 강하게 해 달라고 요청할 수 있습니다. 불편하면 참지 말고 즉시 중단을 요청하세요."
+        }
+      }
+    },
+    {
+      "id": "taipei-local-time-overseas-spa-booking",
+      "date": "2027-01-13",
+      "text": {
+        "zh-Hant": {
+          "q": "人在日本或韓國先預約台北按摩，日期與時間應該填哪個時區？",
+          "a": "請以台北當地時間（UTC+8）選擇希望到店的日期和開始時間。日本及韓國通常比台灣快1小時，例如日本或韓國晚上8點為台北晚上7點。預約後請保存成功頁面的日期、時間與預約編號，按台北時間到店。"
+        },
+        "zh-Hans": {
+          "q": "人在日本或韩国提前预约台北按摩，日期和时间应该填哪个时区？",
+          "a": "请按台北当地时间（UTC+8）选择希望到店的日期和开始时间。日本及韩国通常比台湾快1小时，例如日本或韩国晚上8点是台北晚上7点。预约后请保存成功页面的日期、时间和预约编号，按台北时间到店。"
+        },
+        "en": {
+          "q": "Which time zone should I use when booking a Taipei massage from Japan or South Korea?",
+          "a": "Choose your arrival date and start time in Taipei local time (UTC+8). Japan and South Korea are generally one hour ahead of Taiwan, so 8 pm there is 7 pm in Taipei. Save the date, time and booking number displayed on the booking success screen and arrive according to Taipei time."
+        },
+        "ja": {
+          "q": "日本や韓国から台北のマッサージを事前予約する場合、日時はどの時間帯で入力しますか？",
+          "a": "ご来店希望日と開始時刻は台北現地時間（UTC+8）でお選びください。日本・韓国は通常台湾より1時間進んでいるため、日本・韓国の20時は台北の19時です。予約成功画面に表示される日時と予約番号を保存し、台北時間に合わせてご来店ください。"
+        },
+        "ko": {
+          "q": "일본이나 한국에서 타이베이 마사지를 미리 예약할 때 어느 시간대를 기준으로 입력하나요?",
+          "a": "방문 날짜와 시작 시각은 타이베이 현지 시간(UTC+8)을 기준으로 선택하세요. 한국과 일본은 일반적으로 대만보다 한 시간 빠르므로 한국·일본 오후 8시는 타이베이 오후 7시입니다. 예약 성공 화면의 날짜, 시각, 예약 번호를 저장하고 타이베이 시간에 맞춰 방문하세요."
+        }
+      }
     }
   ]
 }
