@@ -732,6 +732,32 @@
           "a": "네. NUO SPA의 오일 마사지는 60분 NT$1,600, 90분 NT$2,300입니다. 예약 전 공식 홈페이지의 LINE, WhatsApp 또는 Messenger로 문의할 수 있습니다. 시작 전에 집중적으로 받고 싶은 부위와 피하고 싶은 부위, 원하는 압력을 담당 테라피스트와 확인해 주세요. 진행 중에도 압력을 조절하거나 특정 부위를 피하거나 잠시 중단해 달라고 요청할 수 있습니다."
         }
       }
+    },
+    {
+      "id": "offline-arrival-booking-number-and-address",
+      "date": "2027-01-03",
+      "text": {
+        "zh-Hant": {
+          "q": "來台北旅遊，出門後手機可能沒有網路，按摩預約成功後要先保存哪些資料？",
+          "a": "官網顯示預約成功並取得預約編號後，建議先將成功畫面、預約日期與台北時間、服務及店址截圖存到手機。店址為台北市大安區仁愛路四段151巷25號5樓，從忠孝敦化站3號出口右轉直走約3分鐘，按5樓門鈴後搭電梯直達5樓。沒有網路時可出示已保存的預約編號供櫃檯核對，不必重新送出預約。若想更改時段或仍未看到成功畫面及編號，請在出發前連線透過官網聯絡入口詢問。"
+        },
+        "zh-Hans": {
+          "q": "来台北旅游，出门后手机可能没有网络，按摩预约成功后要先保存哪些资料？",
+          "a": "官网显示预约成功并取得预约编号后，建议先将成功页面、预约日期和台北时间、服务及店址截图保存到手机。店址为台北市大安区仁爱路四段151巷25号5楼，从忠孝敦化站3号出口右转直走约3分钟，按5楼门铃后乘电梯直达5楼。没有网络时可出示已保存的预约编号供前台核对，不必重新提交预约。如需更改时段，或还未看到成功页面及编号，请在出发前联网通过官网联系入口咨询。"
+        },
+        "en": {
+          "q": "What should I save before visiting NUO SPA if I may not have mobile internet in Taipei?",
+          "a": "Once the website shows a successful booking and gives you a booking number, save a screenshot of that screen, your date and Taipei local time, your service and the address. NUO SPA is on the fifth floor at No. 25, Lane 151, Section 4, Ren’ai Road, Da’an District, Taipei. From Zhongxiao Dunhua MRT Exit 3, turn right and walk straight for about three minutes, ring the 5F doorbell and take the lift to the fifth floor. You can show your saved booking number to reception for checking without submitting another booking. If you need to change the time or have not received a successful booking screen and number, connect to the internet before leaving and use the contact options on our website."
+        },
+        "ja": {
+          "q": "台北旅行中にスマホがオフラインになる場合、マッサージの予約後に何を保存しておけばよいですか？",
+          "a": "公式サイトで予約成功画面が表示され、予約番号が発行されたら、その画面、予約日・台北現地時刻、コース、住所をスクリーンショットで保存しておくと便利です。住所は台北市大安区仁愛路四段151巷25号5階です。忠孝敦化駅3番出口を右に出て約3分直進し、5階の呼び鈴を押してエレベーターでお上がりください。通信できない場合は、保存した予約番号を受付で提示して照合できます。再度予約を送信する必要はありません。時間変更が必要な場合や成功画面と予約番号を確認できていない場合は、出発前に通信できる環境で公式サイトの連絡窓口からお問い合わせください。"
+        },
+        "ko": {
+          "q": "타이베이 여행 중 휴대전화 인터넷이 안 될 수 있는데, 마사지 예약 후 무엇을 저장해 두면 좋을까요?",
+          "a": "공식 홈페이지에서 예약 성공 화면이 표시되고 예약 번호가 발급되면 그 화면과 예약 날짜·타이베이 현지 시각, 코스, 주소를 캡처해 저장해 두세요. 주소는 타이베이시 다안구 仁愛路四段151巷25號 5층입니다. 중샤오둔화역 3번 출구에서 오른쪽으로 약 3분 직진한 뒤 5층 초인종을 누르고 엘리베이터로 올라오세요. 인터넷 연결이 없을 때는 저장한 예약 번호를 프런트에 보여 주고 확인받을 수 있으므로 다시 예약할 필요가 없습니다. 시간 변경이 필요하거나 성공 화면과 예약 번호를 아직 확인하지 못했다면 출발 전에 인터넷에 연결해 공식 홈페이지의 문의 채널로 연락하세요."
+        }
+      }
     }
   ]
 }
