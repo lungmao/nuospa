@@ -968,54 +968,54 @@
       }
     },
     {
-      "id": "massage-pressure-adjust-during-session",
+      "id": "non-treatment-companion-waiting",
       "date": "2027-01-12",
       "text": {
         "zh-Hant": {
-          "q": "在忠孝敦化做精油按摩，過程中覺得力道太重或太輕，可以調整嗎？",
-          "a": "可以。按摩開始前先告訴老師偏好的力道；服務過程中若想更輕或更重，可以隨時提出。若感到不舒服，請立即告知老師暫停，不必勉強忍耐。"
+          "q": "到台北東區按摩，如果朋友只陪同、不做按摩，可以一起來嗎？",
+          "a": "預約時請註明一位接受按摩、另一位僅陪同。若希望朋友在店內等候，請先透過官網聯絡入口確認當日等候空間與安排，不必替沒有接受服務的人直接選按摩課程。"
         },
         "zh-Hans": {
-          "q": "在忠孝敦化做精油按摩，过程中觉得力度太重或太轻，可以调整吗？",
-          "a": "可以。按摩开始前先告诉按摩师偏好的力度；服务过程中如果想更轻或更重，可以随时提出。如果感到不舒服，请立即告知按摩师暂停，不必勉强忍耐。"
+          "q": "到台北东区按摩，如果朋友只陪同、不做按摩，可以一起去吗？",
+          "a": "预约时请注明一位接受按摩、另一位仅陪同。如果希望朋友在店内等候，请先通过官网联系入口确认当天等候空间和安排，不必替不接受服务的人直接选择按摩项目。"
         },
         "en": {
-          "q": "Can I ask my massage therapist near Zhongxiao Dunhua to adjust the pressure during a session?",
-          "a": "Yes. Tell your therapist your preferred pressure before the oil massage begins. You can ask for lighter or firmer pressure at any point. If you feel uncomfortable, ask your therapist to pause immediately; there is no need to tolerate discomfort."
+          "q": "Can a friend accompany me to a massage in Taipei’s East District without booking a treatment?",
+          "a": "When booking, indicate that one guest will receive a massage and the other is only accompanying them. If your friend wants to wait inside, contact us through the website first to check waiting arrangements and space for that day. There is no need to select a massage for someone who does not want a treatment."
         },
         "ja": {
-          "q": "忠孝敦化のオイルマッサージ中に力加減を変えてもらえますか？",
-          "a": "はい。始める前にお好みの力加減を担当者へお伝えください。施術中でも弱め・強めのご希望をいつでもお伝えいただけます。不快に感じた場合は無理に我慢せず、すぐに中断をお申し出ください。"
+          "q": "台北東区でマッサージを受ける際、施術を受けない友人も一緒に行けますか？",
+          "a": "ご予約時に、お一人が施術を受け、もうお一人は付き添いのみであることをお伝えください。店内での待機をご希望の場合は、公式サイトの連絡先から当日の待機スペースや対応をご確認ください。施術を受けない方のコースを選択する必要はありません。"
         },
         "ko": {
-          "q": "중샤오둔화에서 오일 마사지 중 압이 너무 강하거나 약하면 조절할 수 있나요?",
-          "a": "네. 시작 전에 선호하는 압을 담당자에게 알려 주세요. 서비스 중에도 더 약하게 또는 더 강하게 해 달라고 요청할 수 있습니다. 불편하면 참지 말고 즉시 중단을 요청하세요."
+          "q": "타이베이 동구에서 마사지 받을 때 마사지를 받지 않는 친구도 함께 갈 수 있나요?",
+          "a": "예약 시 한 명만 마사지를 받고 다른 한 명은 동행만 한다고 알려 주세요. 매장 안에서 기다리길 원한다면 홈페이지 연락 버튼을 통해 당일 대기 공간과 가능 여부를 미리 확인하세요. 서비스를 받지 않을 분의 마사지 코스를 선택할 필요는 없습니다."
         }
       }
     },
     {
-      "id": "taipei-local-time-overseas-spa-booking",
+      "id": "lost-booking-number-contact-reception",
       "date": "2027-01-13",
       "text": {
         "zh-Hant": {
-          "q": "人在日本或韓國先預約台北按摩，日期與時間應該填哪個時區？",
-          "a": "請以台北當地時間（UTC+8）選擇希望到店的日期和開始時間。日本及韓國通常比台灣快1小時，例如日本或韓國晚上8點為台北晚上7點。預約後請保存成功頁面的日期、時間與預約編號，按台北時間到店。"
+          "q": "已在諾 SPA 官網預約成功，但找不到預約編號，還要重新預約嗎？",
+          "a": "先不要重複預約。請從官網的 LINE、Messenger 或 WhatsApp 聯絡入口私下聯絡櫃檯，提供原先預約的日期、時間及服務，請櫃檯協助核對紀錄。不要把姓名、電話或預約資料發布在公開評論區。"
         },
         "zh-Hans": {
-          "q": "人在日本或韩国提前预约台北按摩，日期和时间应该填哪个时区？",
-          "a": "请按台北当地时间（UTC+8）选择希望到店的日期和开始时间。日本及韩国通常比台湾快1小时，例如日本或韩国晚上8点是台北晚上7点。预约后请保存成功页面的日期、时间和预约编号，按台北时间到店。"
+          "q": "已在诺 SPA 官网预约成功，但找不到预约编号，还要重新预约吗？",
+          "a": "先不要重复预约。请通过官网的 LINE、Messenger 或 WhatsApp 联系入口私下联系前台，提供原先预约的日期、时间和服务，请前台协助核对记录。不要把姓名、电话或预约资料发布在公开评论区。"
         },
         "en": {
-          "q": "Which time zone should I use when booking a Taipei massage from Japan or South Korea?",
-          "a": "Choose your arrival date and start time in Taipei local time (UTC+8). Japan and South Korea are generally one hour ahead of Taiwan, so 8 pm there is 7 pm in Taipei. Save the date, time and booking number displayed on the booking success screen and arrive according to Taipei time."
+          "q": "I successfully booked NUO SPA online but lost my booking number. Should I book again?",
+          "a": "Do not make a duplicate booking yet. Contact reception privately using the LINE, Messenger or WhatsApp links on our official website and provide your original booking date, time and service so reception can check the record. Do not post your name, phone number or booking details in public reviews."
         },
         "ja": {
-          "q": "日本や韓国から台北のマッサージを事前予約する場合、日時はどの時間帯で入力しますか？",
-          "a": "ご来店希望日と開始時刻は台北現地時間（UTC+8）でお選びください。日本・韓国は通常台湾より1時間進んでいるため、日本・韓国の20時は台北の19時です。予約成功画面に表示される日時と予約番号を保存し、台北時間に合わせてご来店ください。"
+          "q": "諾 SPAのオンライン予約が成功したのに予約番号が見つかりません。もう一度予約すべきですか？",
+          "a": "まず重複予約はお控えください。公式サイトのLINE、Messenger、WhatsAppから受付へ個別にご連絡いただき、元の予約日、時刻、メニューをお伝えのうえ、予約記録の確認をご依頼ください。氏名、電話番号、予約情報を公開口コミ欄に投稿しないでください。"
         },
         "ko": {
-          "q": "일본이나 한국에서 타이베이 마사지를 미리 예약할 때 어느 시간대를 기준으로 입력하나요?",
-          "a": "방문 날짜와 시작 시각은 타이베이 현지 시간(UTC+8)을 기준으로 선택하세요. 한국과 일본은 일반적으로 대만보다 한 시간 빠르므로 한국·일본 오후 8시는 타이베이 오후 7시입니다. 예약 성공 화면의 날짜, 시각, 예약 번호를 저장하고 타이베이 시간에 맞춰 방문하세요."
+          "q": "누오 스파 홈페이지 예약에 성공했는데 예약 번호를 찾을 수 없어요. 다시 예약해야 하나요?",
+          "a": "먼저 중복 예약하지 마세요. 공식 홈페이지의 LINE, Messenger 또는 WhatsApp 링크로 직원에게 비공개로 연락하고 기존 예약 날짜, 시각, 서비스를 알려 예약 기록을 확인해 달라고 요청하세요. 이름과 전화번호, 예약 정보를 공개 리뷰에 올리지 마세요."
         }
       }
     }
