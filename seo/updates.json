@@ -581,24 +581,24 @@
       "date": "2026-12-28",
       "text": {
         "zh-Hant": {
-          "q": "還沒決定按摩時間，想先用訊息詢問 60 或 90 分鐘方案，可以不填預約表嗎？",
-          "a": "可以，先用諾 SPA 官網的 LINE 或 WhatsApp 詢問，不必填預約表。精油按摩每人 60 分鐘 NT$1,600，90 分鐘 NT$2,300，多 30 分鐘相差 NT$700。兩人選相同時長，按單人標價合計分別為 NT$3,200 和 NT$4,600。可把日期和時間換成您的行程，傳送「您好，我們兩位想週六晚上 7 點到 8 點之間同時開始精油按摩。60 分鐘和 90 分鐘各有哪些空檔？請幫忙確認兩人總價。」詢問空檔不會保留時段。若已有預約編號，請附上編號詢問，避免重複下單。"
+          "q": "在 Google 地圖找到台北東區忠孝敦化按摩，如何比較 60 或 90 分鐘價格與空檔？",
+          "a": "在諾 SPA 的 Google 商家點「預訂」，進入專用預訂頁，即可先選精油按摩時長與人數、查看合計價格。每人 60 分鐘 NT$1,600、90 分鐘 NT$2,300，相差 NT$700；兩人同選 60 分鐘合計 NT$3,200，同選 90 分鐘合計 NT$4,600。想直接預約，點「選擇日期與時間」，選好的方案及人數會帶入官網；顯示預約成功且取得編號即保留時段。如果還沒決定，可直接用 LINE、WhatsApp 或 Messenger 詢問日期、人數與空檔，不必先填表。詢問本身不會保留時段。諾 SPA 位於仁愛路四段151巷25號5樓，忠孝敦化站3號出口步行約3分鐘。"
         },
         "zh-Hans": {
-          "q": "还没决定按摩时间，想先发消息咨询 60 或 90 分钟方案，可以不填预约表吗？",
-          "a": "可以，先用诺 SPA 官网的 LINE 或 WhatsApp 咨询，无需填写预约表。精油按摩每人 60 分钟 NT$1,600，90 分钟 NT$2,300，多 30 分钟相差 NT$700。两人选择相同时长，按单人标价合计分别为 NT$3,200 和 NT$4,600。可以按您的行程替换日期和时间，发送“您好，我们两位想周六晚上 7 点到 8 点之间同时开始精油按摩。60 分钟和 90 分钟各有哪些空档？请帮忙确认两人总价。”咨询空档不会保留时段。如果已有预约编号，请附上编号咨询，避免重复预约。"
+          "q": "在 Google 地图找到台北东区忠孝敦化按摩，如何比较 60 或 90 分钟的价格和空档？",
+          "a": "在诺 SPA 的 Google 商家点击“预订”，进入专用预订页，先选精油按摩时长和人数，即可查看合计价格。每人 60 分钟 NT$1,600，90 分钟 NT$2,300，相差 NT$700；两人都选 60 分钟共 NT$3,200，都选 90 分钟共 NT$4,600。想直接预约，点击“选择日期和时间”，所选方案和人数会带入官网；显示预约成功并取得编号即保留时段。如果还没决定，可直接用 LINE、WhatsApp 或 Messenger 咨询日期、人数和空档，无需先填表。咨询本身不会保留时段。诺 SPA 位于仁爱路四段151巷25号5楼，忠孝敦化站3号出口步行约3分钟。"
         },
         "en": {
-          "q": "Can I message NUO SPA to compare 60- and 90-minute massages before filling out a booking form?",
-          "a": "Yes. Use LINE or WhatsApp on the NUO SPA website without submitting a booking form. An oil massage costs NT$1,600 per person for 60 minutes or NT$2,300 for 90 minutes. The extra 30 minutes cost NT$700 each. At those rates, two guests pay NT$3,200 for 60 minutes each or NT$4,600 for 90 minutes each. Try this message with your own date and time: “Could we both start an oil massage between 7 and 8 pm this Saturday? What times are available for each duration, and what would the total be for two?” An inquiry alone does not reserve a slot. If you already have a booking number, include it instead of booking again."
+          "q": "Found NUO SPA on Google Maps? How can I compare 60- and 90-minute massages near Zhongxiao Dunhua?",
+          "a": "Tap Book on the NUO SPA Google Business Profile to open our booking page. Select an oil massage duration and number of guests to see the total before you proceed. The price is NT$1,600 for 60 minutes or NT$2,300 for 90 minutes per person, a difference of NT$700. For two guests taking the same duration, the totals are NT$3,200 and NT$4,600 respectively. To book online, continue to the date and time selection; your chosen plan and guest count carry over. A successful booking with a booking number reserves your slot. If you are still deciding, use LINE, WhatsApp or Messenger to ask about available times without submitting the form. A message alone does not reserve a slot. Find us at No. 25, Lane 151, Section 4, Ren’ai Road, 5F, about a three-minute walk from Zhongxiao Dunhua MRT Exit 3."
         },
         "ja": {
-          "q": "60分と90分のマッサージで迷っています。予約フォームを送信せずにメッセージで相談できますか？",
-          "a": "はい。予約フォームを送信せずに、諾 SPA公式サイトのLINEまたはWhatsAppからご相談いただけます。オイルマッサージはお一人60分NT$1,600、90分NT$2,300で、30分の差額はNT$700です。お二人とも60分なら合計NT$3,200、90分なら合計NT$4,600です。日時を変えて使える文例です。「今週土曜日の19時から20時の間に、2人同時にオイルマッサージを始められますか？60分と90分それぞれの空き時間と2人分の合計料金を教えてください。」お問い合わせだけでは予約は確定しません。すでに予約番号がある方は、再予約せずに番号を添えてご連絡ください。"
+          "q": "Google マップで忠孝敦化駅近くのマッサージを見つけました。60分と90分の料金や空き状況はどう比較できますか？",
+          "a": "諾 SPA（NUO SPA）の Google ビジネス プロフィールの予約ボタンから専用予約ページを開き、オイルマッサージの時間と人数を選ぶと合計料金を確認できます。お一人60分NT$1,600、90分NT$2,300で差額はNT$700です。お二人とも60分なら合計NT$3,200、90分ならNT$4,600です。オンライン予約に進むと、選択したメニューと人数が公式サイトに引き継がれます。予約完了画面に予約番号が表示されたら予約が確定します。まだ迷っている場合はLINE、WhatsApp、Messengerから空き状況をご相談ください。お問い合わせだけでは予約枠は確保されません。店舗は仁愛路四段151巷25号5階、忠孝敦化駅3番出口から徒歩約3分です。"
         },
         "ko": {
-          "q": "60분과 90분 마사지 중 고민 중인데 예약 양식 없이 메시지로 먼저 문의할 수 있나요?",
-          "a": "네. 예약 양식을 제출하지 않고 NUO SPA 홈페이지의 LINE이나 WhatsApp으로 문의하실 수 있습니다. 오일 마사지는 1인 기준 60분 NT$1,600, 90분 NT$2,300으로 30분 차이에 NT$700이 더 듭니다. 두 분 모두 60분을 선택하면 총 NT$3,200, 90분을 선택하면 총 NT$4,600입니다. 원하는 날짜와 시간으로 바꿔 보내세요. “이번 토요일 저녁 7시에서 8시 사이에 두 명이 동시에 오일 마사지를 시작할 수 있나요? 60분과 90분 각각 가능한 시작 시간과 두 명의 총요금을 알려 주세요.” 문의만으로는 시간이 확보되지 않습니다. 이미 예약 번호가 있다면 다시 예약하지 말고 번호를 함께 보내 주세요."
+          "q": "Google 지도에서 중샤오둔화역 근처 마사지를 찾았어요. 60분과 90분 가격과 예약 가능 시간을 어떻게 비교하나요?",
+          "a": "NUO SPA의 Google 비즈니스 프로필에서 예약 버튼을 누르면 전용 예약 페이지가 열립니다. 오일 마사지 시간과 인원을 선택하면 총금액을 확인할 수 있어요. 1인 60분은 NT$1,600, 90분은 NT$2,300으로 차이는 NT$700입니다. 두 분 모두 60분이면 NT$3,200, 90분이면 NT$4,600입니다. 날짜와 시간 선택으로 진행하면 선택한 코스와 인원이 공식 홈페이지 예약 양식에 반영됩니다. 예약 완료 화면에 예약 번호가 표시되면 해당 시간이 확보됩니다. 아직 결정하지 않았다면 LINE, WhatsApp 또는 Messenger로 날짜와 인원, 가능한 시간을 문의할 수 있습니다. 문의만으로는 예약이 확정되지 않습니다. 타이베이 런아이루 4단 151항 25번지 5층, 중샤오둔화역 3번 출구에서 도보 약 3분입니다."
         }
       }
     },
