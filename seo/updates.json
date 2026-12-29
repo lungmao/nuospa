@@ -634,24 +634,24 @@
       "guide": "massage-for-two",
       "text": {
         "zh-Hant": {
-          "q": "原本預約一人按摩，朋友臨時想一起來忠孝敦化諾 SPA，怎麼追加？",
-          "a": "請先用官網的 LINE、WhatsApp 或 Messenger 聯繫櫃檯，提供原預約日期、開始時間及需求編號（如有），再告知同行者想選的服務與時長。若兩位都選60分鐘精油按摩，按官網單人標價 NT$1,600 計算，合計 NT$3,200。是否能同時開始或安排同一包廂，須由櫃檯確認；不要把原本一人的確認視為兩人均已預約。"
+          "q": "在忠孝敦化預約一人按摩後，怎麼加一位朋友？兩人精油按摩多少錢？",
+          "a": "請保留原預約，先用諾 SPA 官網的 LINE、WhatsApp 或 Messenger 私訊櫃檯，不必重訂兩人。可直接填入「我的預約編號是［編號］，已訂［日期、時間］一位。想加一位做［服務、分鐘數］，可以同時開始嗎？如果沒有雙人包廂，分兩間可以嗎？」沒有編號也可先提供日期與時間。兩人都做 60 分鐘精油按摩，每人 NT$1,600，合計 NT$3,200。若一位做 60 分鐘、另一位做 90 分鐘（NT$2,300），合計 NT$3,900，同時開始會相差 30 分鐘結束。原預約只保留一位，同行者的時段與包廂請等櫃檯確認。"
         },
         "zh-Hans": {
-          "q": "原本预约一人按摩，朋友临时想一起来忠孝敦化诺 SPA，怎么追加？",
-          "a": "请先通过官网的 LINE、WhatsApp 或 Messenger 联系前台，提供原预约日期、开始时间及需求编号（如有），再告知同行者想选的服务和时长。若两位都选60分钟精油按摩，按官网单人标价 NT$1,600 计算，合计 NT$3,200。能否同时开始或安排同一包厢，须由前台确认；不要把原本一人的确认视为两人均已预约。"
+          "q": "在忠孝敦化预约一人按摩后，怎么加一位朋友？两人精油按摩多少钱？",
+          "a": "请保留原预约，先通过诺 SPA 官网的 LINE、WhatsApp 或 Messenger 私信前台，不必重新预订两人。可以这样问「我的预约编号是［编号］，已订［日期、时间］一位。想加一位做［服务、分钟数］，可以同时开始吗？如果没有双人包厢，分两间可以吗？」没有编号也可先提供日期和时间。两人都做 60 分钟精油按摩，每人 NT$1,600，合计 NT$3,200。若一位做 60 分钟、另一位做 90 分钟（NT$2,300），合计 NT$3,900，同时开始会相差 30 分钟结束。原预约只保留一位，同行者的时段和包厢请等前台确认。"
         },
         "en": {
-          "q": "I booked a solo massage in Zhongxiao Dunhua. How can I add a friend at NUO SPA?",
-          "a": "Contact reception through the LINE, WhatsApp or Messenger links on our website. Share your original appointment date, start time and request number if available, then tell us which service and duration your friend prefers. Two 60-minute oil massages cost NT$3,200 at the regular listed price of NT$1,600 each. Reception must confirm whether a simultaneous start or shared room can be arranged; confirmation for one guest does not confirm a booking for two."
+          "q": "Can I add a friend to my massage booking near Zhongxiao Dunhua Station? How much would we pay together?",
+          "a": "Keep your original booking. Message NUO SPA via LINE, WhatsApp or Messenger on our website before making another reservation. Try “I booked for one on [date] at [time]. My booking number is [number, if available]. Can a friend join me for [service and duration] at the same time? Could we use separate rooms if a shared room is unavailable?” Two 60-minute oil massages cost NT$1,600 each, or NT$3,200 total. A 60-minute and a 90-minute oil massage (NT$2,300) cost NT$3,900 together. If you start together, one of you will finish 30 minutes earlier. Your booking covers one person until reception confirms the extra guest and room arrangements."
         },
         "ja": {
-          "q": "忠孝敦化の諾 SPA で一人分を予約しました。急に友人も一緒に行きたい場合はどうすればよいですか？",
-          "a": "公式サイトの LINE、WhatsApp または Messenger から受付にご連絡ください。元の予約日、開始時刻、受付番号（お持ちの場合）と、ご友人の希望メニュー・所要時間をお伝えください。お二人とも60分のオイルマッサージなら、通常掲載料金は一人 NT$1,600、合計 NT$3,200 です。同時開始や同室の可否は受付が確認します。一人分の予約確定は二人分の予約確定を意味しません。"
+          "q": "忠孝敦化駅近くの諾 SPAでマッサージを1名で予約しました。友人を追加できますか？2人分の料金はいくらですか？",
+          "a": "元の予約はそのままに、公式サイトのLINE、WhatsApp、Messengerから受付にご相談ください。例「［日時］に1名で予約しています。予約番号は［お持ちの場合は番号］です。友人も［コース・分数］で同時に始められますか？同室が難しければ別室でも大丈夫ですか？」60分のオイルマッサージは1名NT$1,600、2名でNT$3,200です。60分と90分（NT$2,300）を1名ずつ選ぶと合計NT$3,900で、同時に始めると終了時刻が30分ずれます。元の予約は1名分です。ご友人の時間枠とお部屋は受付からの返答をお待ちください。"
         },
         "ko": {
-          "q": "중샤오둔화 NUO SPA에 혼자 마사지 예약을 했는데 친구도 함께 가고 싶다면 어떻게 추가하나요?",
-          "a": "공식 홈페이지의 LINE, WhatsApp 또는 Messenger를 통해 프런트에 문의해 주세요. 기존 예약 날짜, 시작 시간, 요청 번호(있는 경우)와 친구가 원하는 서비스 및 소요 시간을 알려 주세요. 두 분 모두 60분 오일 마사지를 선택하면 홈페이지 정상 표시 가격은 1인 NT$1,600, 합계 NT$3,200입니다. 동시 시작이나 같은 룸 이용 가능 여부는 프런트의 확인이 필요합니다. 한 사람의 예약 확정은 두 사람의 예약 확정을 의미하지 않습니다."
+          "q": "중샤오둔화역 근처 누오 스파에서 1인 마사지를 예약했어요. 친구를 추가하면 두 사람 요금은 얼마인가요?",
+          "a": "기존 예약은 그대로 두고 공식 홈페이지의 LINE, WhatsApp 또는 Messenger로 먼저 문의해 주세요. 예시 “［날짜와 시간］에 한 명 예약했습니다. 예약 번호는 ［있는 경우 기재］입니다. 친구가 ［서비스와 이용 시간］을 추가해 같이 시작할 수 있나요? 2인실이 없으면 각자 다른 방에서 받을 수 있나요?” 60분 오일 마사지는 1인 NT$1,600으로 두 분 합계 NT$3,200입니다. 한 분은 60분, 다른 한 분은 90분(NT$2,300)을 선택하면 합계 NT$3,900이며 동시에 시작하면 30분 차이로 끝납니다. 기존 예약은 한 분만 해당하므로 친구의 예약 시간과 방 배정은 프런트의 답변을 기다려 주세요."
         }
       }
     },
